@@ -1,0 +1,1 @@
+{"train/total_steps": 201600, "train/imagined_return": 42.5390936229378, "train/policy_loss": 0.3052132455376481, "_timestamp": 1774985197.256191, "_runtime": 3782.4913239479065, "_step": 104, "_wandb": {"runtime": 3781}}

@@ -1,0 +1,214 @@
+dataset:
+  to_name: gberseth/libero-data-no-noops-64px
+  num_episodes: 0
+  chunk_size: 100
+  buffer_size: 50000
+  encode_with_t5: false
+  t5_version: t5-small
+  chars_list:
+  - ' '
+  - ','
+  - .
+  - '0'
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '!'
+  - '?'
+  - '"'
+  - ''''
+  - (
+  - )
+  - '-'
+  - _
+  - ':'
+  - ;
+  - '@'
+  - '#'
+  - $
+  - '%'
+  - '&'
+  - '*'
+  - +
+  - '='
+  - <
+  - '>'
+  - /
+  - \\
+  - '|'
+  - '~'
+  - '`'
+  - A
+  - B
+  - C
+  - D
+  - E
+  - F
+  - G
+  - H
+  - I
+  - J
+  - K
+  - L
+  - M
+  - 'N'
+  - O
+  - P
+  - Q
+  - R
+  - S
+  - T
+  - U
+  - V
+  - W
+  - X
+  - 'Y'
+  - Z
+  - a
+  - b
+  - c
+  - d
+  - e
+  - f
+  - g
+  - h
+  - i
+  - j
+  - k
+  - l
+  - m
+  - 'n'
+  - o
+  - p
+  - q
+  - r
+  - s
+  - t
+  - u
+  - v
+  - w
+  - x
+  - 'y'
+  - z
+  load_dataset: true
+  download_all: false
+  save_initial_dataset: false
+  use_generator: false
+  dataset_indicies: {}
+  action_std:
+  - 0.3124798834323883
+  - 0.37134110927581787
+  - 0.4139348864555359
+  - 0.04684387892484665
+  - 0.06005333364009857
+  - 0.08120378851890564
+  - 0.4986436367034912
+  action_mean:
+  - 0.044201772660017014
+  - 0.03035518154501915
+  - -0.10015746206045151
+  - 0.005030587315559387
+  - 0.002572480821982026
+  - -0.005025846417993307
+  - 0.536292552947998
+  action_scaling: 0.5,
+  state_mean:
+  - -0.0011230926513074045
+  - -0.0002634865379064686
+  - 0.0006436482461208708
+  - 0.00027720820152258874
+  - -0.0005974869737108643
+  - 0.00018720179682490902
+  - 0.625765860080719
+  state_std:
+  - 0.012801983393728733
+  - 0.019161013886332512
+  - 0.016479915007948875
+  - 0.00027720820152258874
+  - -0.0005974869737108643
+  - 0.00018720179682490902
+  - 0.625765860080719
+experiment:
+  name: hw3_transformer_grpo_seed0
+  project: mini-grp-hw3
+  description: Transformer policy fine-tuned from HW1 checkpoint with RL
+r_seed: 0
+init_checkpoint: outputs/2026-01-30/20-30-14 q3_t5/miniGRP.pth
+rl:
+  algorithm: grpo
+sim:
+  task_set: libero_spatial
+  eval_tasks:
+  - 9
+  eval_episodes: 5
+  episode_length: 300
+  use_fast_env: true
+training:
+  total_env_steps: 200000
+  rollout_length: 128
+  ppo_epochs: 10
+  minibatch_size: 64
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_eps: 0.2
+  value_coeff: 0.5
+  entropy_coeff: 0.01
+  max_grad_norm: 0.5
+  learning_rate: 1.0e-05
+  normalize_advantages: true
+  normalize_rewards: false
+grpo:
+  group_size: 8
+  num_groups: 16
+value:
+  hidden_dim: 256
+  n_layers: 2
+  learning_rate: 0.0003
+eval_interval: 10000
+log_interval: 1000
+save_interval: 50000
+vocab_size: 32
+n_embd: 512
+n_patches: 8
+patch_size: 8
+n_head: 16
+n_blocks: 4
+dropout: 0.2
+action_dim: 7
+load_action_bounds: true
+env:
+  action_std:
+  - 0.012801983393728733
+  - 0.019161013886332512
+  - 0.016479915007948875
+  - 0.03680804371833801
+  - 0.03882618248462677
+  - 0.07129465043544769
+  - 0.580714762210846
+  action_mean:
+  - 0.0006368956528604031
+  - 9.940937889041379e-05
+  - 0.00018578088202048093
+  - -0.00014738106983713806
+  - -0.00243544764816761
+  - 0.0003118338354397565
+  - 0.625765860080719
+  gripper_closed_std: 1.0
+policy:
+  action_stacking: 1
+  obs_stacking: 2
+  use_image_augmentations: true
+  dtype: float32
+  action_type: continuous
+  use_pose_data: 1
+  discrete_action: false
+image_shape:
+- 64
+- 64
+- 3

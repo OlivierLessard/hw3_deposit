@@ -1,0 +1,5 @@
+- experiment.name=hw3_transformer_ppo_seed0
+- r_seed=0
+- rl.algorithm=ppo
+- sim.task_set=libero_spatial
+- sim.eval_tasks=[9]

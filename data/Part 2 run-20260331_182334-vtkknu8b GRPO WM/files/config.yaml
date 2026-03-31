@@ -1,0 +1,319 @@
+wandb_version: 1
+
+_wandb:
+  desc: null
+  value:
+    cli_version: 0.13.1
+    framework: huggingface
+    is_jupyter_run: false
+    is_kaggle_kernel: false
+    python_version: 3.10.19
+    start_time: 1774981414.764867
+    t:
+      1:
+      - 1
+      - 50
+      - 55
+      2:
+      - 1
+      - 2
+      - 3
+      - 11
+      - 41
+      - 49
+      - 50
+      - 55
+      3:
+      - 2
+      - 13
+      - 16
+      - 23
+      4: 3.10.19
+      5: 0.13.1
+      8:
+      - 5
+action_dim:
+  desc: null
+  value: 7
+dataset:
+  desc: null
+  value:
+    action_mean:
+    - 0.044201772660017014
+    - 0.03035518154501915
+    - -0.10015746206045151
+    - 0.005030587315559387
+    - 0.002572480821982026
+    - -0.005025846417993307
+    - 0.536292552947998
+    action_scaling: 0.5,
+    action_std:
+    - 0.3124798834323883
+    - 0.37134110927581787
+    - 0.4139348864555359
+    - 0.04684387892484665
+    - 0.06005333364009857
+    - 0.08120378851890564
+    - 0.4986436367034912
+    buffer_size: 50000
+    chars_list:
+    - ' '
+    - ','
+    - .
+    - '0'
+    - '1'
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    - '!'
+    - '?'
+    - '"'
+    - ''''
+    - (
+    - )
+    - '-'
+    - _
+    - ':'
+    - ;
+    - '@'
+    - '#'
+    - $
+    - '%'
+    - '&'
+    - '*'
+    - +
+    - '='
+    - <
+    - '>'
+    - /
+    - \\
+    - '|'
+    - '~'
+    - '`'
+    - A
+    - B
+    - C
+    - D
+    - E
+    - F
+    - G
+    - H
+    - I
+    - J
+    - K
+    - L
+    - M
+    - N
+    - O
+    - P
+    - Q
+    - R
+    - S
+    - T
+    - U
+    - V
+    - W
+    - X
+    - Y
+    - Z
+    - a
+    - b
+    - c
+    - d
+    - e
+    - f
+    - g
+    - h
+    - i
+    - j
+    - k
+    - l
+    - m
+    - n
+    - o
+    - p
+    - q
+    - r
+    - s
+    - t
+    - u
+    - v
+    - w
+    - x
+    - y
+    - z
+    chunk_size: 100
+    dataset_indicies: {}
+    download_all: false
+    encode_with_t5: false
+    load_dataset: true
+    num_episodes: 0
+    pose_mean:
+    - -0.025086650624871254
+    - 0.13407054543495178
+    - 1.0256017446517944
+    - 0.9899610877037048
+    - -0.09843368083238602
+    - -0.023222042247653008
+    - 0.02138819918036461
+    pose_std:
+    - 0.12043842673301697
+    - 0.07237331569194794
+    - 0.12468966096639633
+    - 0.01539379358291626
+    - 0.13247355818748474
+    - 0.02883189357817173
+    - 0.023439111188054085
+    save_initial_dataset: false
+    state_mean:
+    - -0.0011230926513074045
+    - -0.0002634865379064686
+    - 0.0006436482461208708
+    - 0.00027720820152258874
+    - -0.0005974869737108643
+    - 0.00018720179682490902
+    - 0.625765860080719
+    state_std:
+    - 0.012801983393728733
+    - 0.019161013886332512
+    - 0.016479915007948875
+    - 0.00027720820152258874
+    - -0.0005974869737108643
+    - 0.00018720179682490902
+    - 0.625765860080719
+    t5_version: t5-small
+    to_name: gberseth/libero-data-no-noops-64px
+    use_generator: false
+dropout:
+  desc: null
+  value: 0.2
+env:
+  desc: null
+  value:
+    action_mean:
+    - 0.0006368956528604031
+    - 9.940937889041379e-05
+    - 0.00018578088202048093
+    - -0.00014738106983713806
+    - -0.00243544764816761
+    - 0.0003118338354397565
+    - 0.625765860080719
+    action_std:
+    - 0.012801983393728733
+    - 0.019161013886332512
+    - 0.016479915007948875
+    - 0.03680804371833801
+    - 0.03882618248462677
+    - 0.07129465043544769
+    - 0.580714762210846
+    gripper_closed_std: 1.0
+eval_interval:
+  desc: null
+  value: 10000
+experiment:
+  desc: null
+  value:
+    description: Transformer policy fine-tuned from HW1 checkpoint with RL
+    name: hw3_transformer_grpo_wm_seed0
+    project: mini-grp-hw3
+grpo:
+  desc: null
+  value:
+    group_size: 8
+    imagination_horizon: 15
+    num_groups: 16
+image_shape:
+  desc: null
+  value:
+  - 64
+  - 64
+  - 3
+init_checkpoint:
+  desc: null
+  value: outputs/2026-01-30/20-30-14 q3_t5/miniGRP.pth
+load_action_bounds:
+  desc: null
+  value: true
+log_interval:
+  desc: null
+  value: 1000
+n_blocks:
+  desc: null
+  value: 4
+n_embd:
+  desc: null
+  value: 512
+n_head:
+  desc: null
+  value: 16
+n_patches:
+  desc: null
+  value: 8
+patch_size:
+  desc: null
+  value: 8
+policy:
+  desc: null
+  value:
+    action_stacking: 1
+    action_type: continuous
+    discrete_action: false
+    dtype: float32
+    obs_stacking: 2
+    use_image_augmentations: true
+    use_pose_data: 1
+r_seed:
+  desc: null
+  value: 0
+rl:
+  desc: null
+  value:
+    algorithm: grpo
+save_interval:
+  desc: null
+  value: 50000
+sim:
+  desc: null
+  value:
+    episode_length: 300
+    eval_episodes: 5
+    eval_tasks:
+    - 9
+    task_set: libero_spatial
+    use_fast_env: true
+training:
+  desc: null
+  value:
+    clip_eps: 0.2
+    entropy_coeff: 0.01
+    gae_lambda: 0.95
+    gamma: 0.99
+    learning_rate: 1.0e-05
+    max_grad_norm: 0.5
+    minibatch_size: 64
+    normalize_advantages: true
+    normalize_rewards: false
+    ppo_epochs: 10
+    rollout_length: 128
+    total_env_steps: 200000
+    value_coeff: 0.5
+use_world_model:
+  desc: null
+  value: true
+value:
+  desc: null
+  value:
+    hidden_dim: 256
+    learning_rate: 0.0003
+    n_layers: 2
+vocab_size:
+  desc: null
+  value: 32
+world_model_path:
+  desc: null
+  value: outputs/2026-02-27/q1_simple_cem_num_samples_200/model_epoch_26_batch_15.pth

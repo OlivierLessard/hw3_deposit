@@ -1,0 +1,149 @@
+2026-03-31 18:23:34,760 INFO    MainThread:664092 [wandb_setup.py:_flush():76] Configure stats pid to 664092
+2026-03-31 18:23:34,760 INFO    MainThread:664092 [wandb_setup.py:_flush():76] Loading settings from /root/.config/wandb/settings
+2026-03-31 18:23:34,760 INFO    MainThread:664092 [wandb_setup.py:_flush():76] Loading settings from /playground/wandb/settings
+2026-03-31 18:23:34,760 INFO    MainThread:664092 [wandb_setup.py:_flush():76] Loading settings from environment variables: {'api_key': '***REDACTED***', '_require_service': 'True'}
+2026-03-31 18:23:34,760 INFO    MainThread:664092 [wandb_setup.py:_flush():76] Inferring run settings from compute environment: {'program_relpath': 'hw3/finetune_transformer_policy_wih_rl.py', 'program': '/playground/hw3/finetune_transformer_policy_wih_rl.py'}
+2026-03-31 18:23:34,761 INFO    MainThread:664092 [wandb_init.py:_log_setup():461] Logging user logs to /playground/wandb/run-20260331_182334-vtkknu8b/logs/debug.log
+2026-03-31 18:23:34,761 INFO    MainThread:664092 [wandb_init.py:_log_setup():462] Logging internal logs to /playground/wandb/run-20260331_182334-vtkknu8b/logs/debug-internal.log
+2026-03-31 18:23:34,761 INFO    MainThread:664092 [wandb_init.py:init():495] calling init triggers
+2026-03-31 18:23:34,761 INFO    MainThread:664092 [wandb_init.py:init():498] wandb.init called with sweep_config: {}
+config: {'dataset': {'to_name': 'gberseth/libero-data-no-noops-64px', 'num_episodes': 0, 'chunk_size': 100, 'buffer_size': 50000, 'encode_with_t5': False, 't5_version': 't5-small', 'chars_list': [' ', ',', '.', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '!', '?', '"', "'", '(', ')', '-', '_', ':', ';', '@', '#', '$', '%', '&', '*', '+', '=', '<', '>', '/', '\\\\', '|', '~', '`', 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z', 'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z'], 'load_dataset': True, 'download_all': False, 'save_initial_dataset': False, 'use_generator': False, 'dataset_indicies': {}, 'action_std': [0.3124798834323883, 0.37134110927581787, 0.4139348864555359, 0.04684387892484665, 0.06005333364009857, 0.08120378851890564, 0.4986436367034912], 'action_mean': [0.044201772660017014, 0.03035518154501915, -0.10015746206045151, 0.005030587315559387, 0.002572480821982026, -0.005025846417993307, 0.536292552947998], 'action_scaling': '0.5,', 'state_mean': [-0.0011230926513074045, -0.0002634865379064686, 0.0006436482461208708, 0.00027720820152258874, -0.0005974869737108643, 0.00018720179682490902, 0.625765860080719], 'state_std': [0.012801983393728733, 0.019161013886332512, 0.016479915007948875, 0.00027720820152258874, -0.0005974869737108643, 0.00018720179682490902, 0.625765860080719], 'pose_mean': [-0.025086650624871254, 0.13407054543495178, 1.0256017446517944, 0.9899610877037048, -0.09843368083238602, -0.023222042247653008, 0.02138819918036461], 'pose_std': [0.12043842673301697, 0.07237331569194794, 0.12468966096639633, 0.01539379358291626, 0.13247355818748474, 0.02883189357817173, 0.023439111188054085]}, 'experiment': {'name': 'hw3_transformer_grpo_wm_seed0', 'project': 'mini-grp-hw3', 'description': 'Transformer policy fine-tuned from HW1 checkpoint with RL'}, 'r_seed': 0, 'init_checkpoint': 'outputs/2026-01-30/20-30-14 q3_t5/miniGRP.pth', 'rl': {'algorithm': 'grpo'}, 'sim': {'task_set': 'libero_spatial', 'eval_tasks': [9], 'eval_episodes': 5, 'episode_length': 300, 'use_fast_env': True}, 'training': {'total_env_steps': 200000, 'rollout_length': 128, 'ppo_epochs': 10, 'minibatch_size': 64, 'gamma': 0.99, 'gae_lambda': 0.95, 'clip_eps': 0.2, 'value_coeff': 0.5, 'entropy_coeff': 0.01, 'max_grad_norm': 0.5, 'learning_rate': 1e-05, 'normalize_advantages': True, 'normalize_rewards': False}, 'grpo': {'group_size': 8, 'num_groups': 16, 'imagination_horizon': 15}, 'value': {'hidden_dim': 256, 'n_layers': 2, 'learning_rate': 0.0003}, 'eval_interval': 10000, 'log_interval': 1000, 'save_interval': 50000, 'vocab_size': 32, 'n_embd': 512, 'n_patches': 8, 'patch_size': 8, 'n_head': 16, 'n_blocks': 4, 'dropout': 0.2, 'action_dim': 7, 'load_action_bounds': True, 'env': {'action_std': [0.012801983393728733, 0.019161013886332512, 0.016479915007948875, 0.03680804371833801, 0.03882618248462677, 0.07129465043544769, 0.580714762210846], 'action_mean': [0.0006368956528604031, 9.940937889041379e-05, 0.00018578088202048093, -0.00014738106983713806, -0.00243544764816761, 0.0003118338354397565, 0.625765860080719], 'gripper_closed_std': 1.0}, 'policy': {'action_stacking': 1, 'obs_stacking': 2, 'use_image_augmentations': True, 'dtype': 'float32', 'action_type': 'continuous', 'use_pose_data': 1, 'discrete_action': False}, 'image_shape': [64, 64, 3], 'use_world_model': True, 'world_model_path': 'outputs/2026-02-27/q1_simple_cem_num_samples_200/model_epoch_26_batch_15.pth'}
+2026-03-31 18:23:34,761 INFO    MainThread:664092 [wandb_init.py:init():548] starting backend
+2026-03-31 18:23:34,761 INFO    MainThread:664092 [wandb_init.py:init():552] setting up manager
+2026-03-31 18:23:34,762 INFO    MainThread:664092 [backend.py:_multiprocessing_setup():97] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2026-03-31 18:23:34,764 INFO    MainThread:664092 [wandb_init.py:init():558] backend started and connected
+2026-03-31 18:23:34,772 INFO    MainThread:664092 [wandb_init.py:init():636] updated telemetry
+2026-03-31 18:23:34,776 INFO    MainThread:664092 [wandb_init.py:init():667] communicating run to backend with 30 second timeout
+2026-03-31 18:23:35,524 INFO    MainThread:664092 [wandb_run.py:_on_init():1982] communicating current version
+2026-03-31 18:23:35,696 INFO    MainThread:664092 [wandb_run.py:_on_init():1986] got version response upgrade_message: "wandb version 0.25.1 is available!  To upgrade, please run:\n $ pip install wandb --upgrade"
+
+2026-03-31 18:23:35,696 INFO    MainThread:664092 [wandb_init.py:init():700] starting run threads in backend
+2026-03-31 18:23:37,410 INFO    MainThread:664092 [wandb_run.py:_console_start():1962] atexit reg
+2026-03-31 18:23:37,410 INFO    MainThread:664092 [wandb_run.py:_redirect():1820] redirect: SettingsConsole.WRAP_RAW
+2026-03-31 18:23:37,410 INFO    MainThread:664092 [wandb_run.py:_redirect():1885] Wrapping output streams.
+2026-03-31 18:23:37,410 INFO    MainThread:664092 [wandb_run.py:_redirect():1907] Redirects installed.
+2026-03-31 18:23:37,411 INFO    MainThread:664092 [wandb_init.py:init():732] run started, returning control to user process
+2026-03-31 19:26:37,483 INFO    MainThread:664092 [wandb_run.py:_finish():1728] finishing run olivierlessard/mini-grp-hw3/vtkknu8b
+2026-03-31 19:26:37,484 INFO    MainThread:664092 [wandb_run.py:_atexit_cleanup():1931] got exitcode: 0
+2026-03-31 19:26:37,485 INFO    MainThread:664092 [wandb_run.py:_restore():1914] restore
+2026-03-31 19:26:37,485 INFO    MainThread:664092 [wandb_run.py:_restore():1920] restore done
+2026-03-31 19:26:37,488 INFO    MainThread:664092 [wandb_run.py:_on_finish():2221] got exit ret: file_counts {
+  wandb_count: 1
+}
+pusher_stats {
+  uploaded_bytes: 1032
+  total_bytes: 1032
+}
+
+2026-03-31 19:26:37,764 INFO    MainThread:664092 [wandb_run.py:_on_finish():2221] got exit ret: file_counts {
+  wandb_count: 1
+}
+pusher_stats {
+  uploaded_bytes: 1032
+  total_bytes: 1032
+}
+
+2026-03-31 19:26:40,620 INFO    MainThread:664092 [wandb_run.py:_on_finish():2221] got exit ret: file_counts {
+  wandb_count: 1
+}
+pusher_stats {
+  uploaded_bytes: 1032
+  total_bytes: 1032
+}
+
+2026-03-31 19:26:41,495 INFO    MainThread:664092 [wandb_run.py:_on_finish():2221] got exit ret: file_counts {
+  wandb_count: 6
+}
+pusher_stats {
+  uploaded_bytes: 1032
+  total_bytes: 29271
+}
+
+2026-03-31 19:26:41,597 INFO    MainThread:664092 [wandb_run.py:_on_finish():2221] got exit ret: file_counts {
+  wandb_count: 6
+}
+pusher_stats {
+  uploaded_bytes: 1032
+  total_bytes: 29271
+}
+
+2026-03-31 19:26:41,702 INFO    MainThread:664092 [wandb_run.py:_on_finish():2221] got exit ret: file_counts {
+  wandb_count: 6
+}
+pusher_stats {
+  uploaded_bytes: 1032
+  total_bytes: 29271
+}
+
+2026-03-31 19:26:41,834 INFO    MainThread:664092 [wandb_run.py:_on_finish():2221] got exit ret: file_counts {
+  wandb_count: 6
+}
+pusher_stats {
+  uploaded_bytes: 1032
+  total_bytes: 29271
+}
+
+2026-03-31 19:26:41,937 INFO    MainThread:664092 [wandb_run.py:_on_finish():2221] got exit ret: file_counts {
+  wandb_count: 6
+}
+pusher_stats {
+  uploaded_bytes: 5139
+  total_bytes: 29271
+}
+
+2026-03-31 19:26:42,042 INFO    MainThread:664092 [wandb_run.py:_on_finish():2221] got exit ret: file_counts {
+  wandb_count: 6
+}
+pusher_stats {
+  uploaded_bytes: 29271
+  total_bytes: 29271
+}
+
+2026-03-31 19:26:42,150 INFO    MainThread:664092 [wandb_run.py:_on_finish():2221] got exit ret: file_counts {
+  wandb_count: 6
+}
+pusher_stats {
+  uploaded_bytes: 29271
+  total_bytes: 29271
+}
+
+2026-03-31 19:26:42,255 INFO    MainThread:664092 [wandb_run.py:_on_finish():2221] got exit ret: file_counts {
+  wandb_count: 6
+}
+pusher_stats {
+  uploaded_bytes: 29271
+  total_bytes: 29271
+}
+
+2026-03-31 19:26:42,366 INFO    MainThread:664092 [wandb_run.py:_on_finish():2221] got exit ret: file_counts {
+  wandb_count: 6
+}
+pusher_stats {
+  uploaded_bytes: 29271
+  total_bytes: 29271
+}
+
+2026-03-31 19:26:43,004 INFO    MainThread:664092 [wandb_run.py:_on_finish():2221] got exit ret: file_counts {
+  wandb_count: 6
+}
+pusher_stats {
+  uploaded_bytes: 29271
+  total_bytes: 29271
+}
+
+2026-03-31 19:26:43,393 INFO    MainThread:664092 [wandb_run.py:_on_finish():2221] got exit ret: done: true
+exit_result {
+}
+file_counts {
+  wandb_count: 6
+}
+pusher_stats {
+  uploaded_bytes: 29271
+  total_bytes: 29271
+}
+local_info {
+}
+
+2026-03-31 19:26:44,504 INFO    MainThread:664092 [wandb_run.py:_footer_history_summary_info():3305] rendering history
+2026-03-31 19:26:44,505 INFO    MainThread:664092 [wandb_run.py:_footer_history_summary_info():3337] rendering summary
+2026-03-31 19:26:44,508 INFO    MainThread:664092 [wandb_run.py:_footer_sync_info():3261] logging synced files

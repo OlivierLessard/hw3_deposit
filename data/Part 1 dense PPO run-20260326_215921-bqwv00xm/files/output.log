@@ -1,0 +1,497 @@
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+/opt/conda/envs/roble/lib/python3.10/site-packages/wandb/sdk/lib/import_hooks.py:246: DeprecationWarning: Deprecated since Python 3.4 and slated for removal in Python 3.12; use importlib.util.find_spec() instead
+  loader = importlib.find_loader(fullname, path)
+[8192/700000] return=-9.258 policy_loss=-0.0689
+[12288/700000] return=-10.201 policy_loss=-0.0474
+--- Starting Evaluation at step 12288 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[2026-03-26 22:02:59,694][py.warnings][WARNING] - /opt/conda/envs/roble/lib/python3.10/site-packages/moviepy/video/fx/painting.py:7: DeprecationWarning: Please import `sobel` from the `scipy.ndimage` namespace; the `scipy.ndimage.filters` namespace is deprecated and will be removed in SciPy 2.0.0.
+  from scipy.ndimage.filters import sobel
+[12288] Eval Return: -7.26 | Eval Success: 0.00
+[16384/700000] return=-4.832 policy_loss=-0.0336
+[20480/700000] return=2.143 policy_loss=-0.0344
+--- Starting Evaluation at step 20480 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[20480] Eval Return: -6.59 | Eval Success: 0.00
+[28672/700000] return=-1.723 policy_loss=-0.0349
+[32768/700000] return=-1.642 policy_loss=-0.0342
+--- Starting Evaluation at step 32768 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[32768] Eval Return: -6.15 | Eval Success: 0.00
+[36864/700000] return=0.681 policy_loss=-0.0225
+[40960/700000] return=5.360 policy_loss=-0.0316
+--- Starting Evaluation at step 40960 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[40960] Eval Return: -6.26 | Eval Success: 0.00
+[45056/700000] return=5.497 policy_loss=-0.0072
+[53248/700000] return=3.965 policy_loss=-0.0409
+--- Starting Evaluation at step 53248 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[53248] Eval Return: 18.55 | Eval Success: 0.00
+[57344/700000] return=10.557 policy_loss=-0.0190
+[61440/700000] return=12.130 policy_loss=-0.0103
+--- Starting Evaluation at step 61440 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[61440] Eval Return: 21.01 | Eval Success: 0.00
+[65536/700000] return=7.202 policy_loss=-0.0264
+[73728/700000] return=7.091 policy_loss=-0.0263
+--- Starting Evaluation at step 73728 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[73728] Eval Return: 20.39 | Eval Success: 0.00
+[77824/700000] return=14.145 policy_loss=-0.0088
+[81920/700000] return=13.251 policy_loss=0.0024
+--- Starting Evaluation at step 81920 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[81920] Eval Return: 19.23 | Eval Success: 0.00
+[86016/700000] return=15.409 policy_loss=-0.0115
+[90112/700000] return=14.554 policy_loss=-0.0012
+--- Starting Evaluation at step 90112 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[90112] Eval Return: 18.68 | Eval Success: 0.00
+[98304/700000] return=14.736 policy_loss=-0.0010
+[102400/700000] return=15.852 policy_loss=0.0011
+--- Starting Evaluation at step 102400 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[102400] Eval Return: 20.47 | Eval Success: 0.00
+[106496/700000] return=11.776 policy_loss=-0.0050
+[110592/700000] return=9.888 policy_loss=-0.0098
+--- Starting Evaluation at step 110592 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[110592] Eval Return: 19.16 | Eval Success: 0.00
+[118784/700000] return=17.657 policy_loss=0.0057
+[122880/700000] return=14.251 policy_loss=-0.0088
+--- Starting Evaluation at step 122880 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[122880] Eval Return: 1.01 | Eval Success: 0.00
+[126976/700000] return=11.399 policy_loss=-0.0069
+[131072/700000] return=9.604 policy_loss=0.0086
+--- Starting Evaluation at step 131072 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[131072] Eval Return: 5.84 | Eval Success: 0.00
+[135168/700000] return=13.495 policy_loss=-0.0011
+[143360/700000] return=19.820 policy_loss=0.0011
+--- Starting Evaluation at step 143360 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[143360] Eval Return: 21.75 | Eval Success: 0.00
+[147456/700000] return=14.617 policy_loss=-0.0110
+[151552/700000] return=5.210 policy_loss=-0.0217
+--- Starting Evaluation at step 151552 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[151552] Eval Return: 21.10 | Eval Success: 0.00
+[155648/700000] return=15.678 policy_loss=-0.0068
+[163840/700000] return=13.918 policy_loss=-0.0020
+--- Starting Evaluation at step 163840 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[163840] Eval Return: 22.32 | Eval Success: 0.00
+[167936/700000] return=16.765 policy_loss=-0.0211
+[172032/700000] return=18.561 policy_loss=-0.0090
+--- Starting Evaluation at step 172032 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[172032] Eval Return: 19.88 | Eval Success: 0.00
+[176128/700000] return=12.175 policy_loss=0.0067
+[180224/700000] return=12.859 policy_loss=-0.0186
+--- Starting Evaluation at step 180224 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[180224] Eval Return: 19.19 | Eval Success: 0.00
+[188416/700000] return=18.629 policy_loss=-0.0005
+[192512/700000] return=17.696 policy_loss=0.0059
+--- Starting Evaluation at step 192512 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[192512] Eval Return: 19.22 | Eval Success: 0.00
+[196608/700000] return=17.790 policy_loss=-0.0057
+[200704/700000] return=18.696 policy_loss=-0.0058
+--- Starting Evaluation at step 200704 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[200704] Eval Return: 19.90 | Eval Success: 0.00
+[208896/700000] return=17.351 policy_loss=-0.0067
+[212992/700000] return=15.679 policy_loss=-0.0007
+--- Starting Evaluation at step 212992 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[212992] Eval Return: 23.51 | Eval Success: 0.00
+[217088/700000] return=12.784 policy_loss=-0.0044
+[221184/700000] return=12.683 policy_loss=0.0116
+--- Starting Evaluation at step 221184 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[221184] Eval Return: 22.91 | Eval Success: 0.00
+[225280/700000] return=19.286 policy_loss=0.0161
+[233472/700000] return=16.150 policy_loss=0.0047
+--- Starting Evaluation at step 233472 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[233472] Eval Return: 19.98 | Eval Success: 0.00
+[237568/700000] return=3.819 policy_loss=0.0555
+[241664/700000] return=17.155 policy_loss=0.0096
+--- Starting Evaluation at step 241664 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[241664] Eval Return: 23.20 | Eval Success: 0.00
+[245760/700000] return=17.452 policy_loss=0.0472
+[253952/700000] return=17.465 policy_loss=0.0023
+--- Starting Evaluation at step 253952 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[253952] Eval Return: 11.10 | Eval Success: 0.00
+[258048/700000] return=10.827 policy_loss=0.0233
+[262144/700000] return=15.515 policy_loss=0.0262
+--- Starting Evaluation at step 262144 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[262144] Eval Return: -5.90 | Eval Success: 0.00
+[266240/700000] return=4.237 policy_loss=0.0349
+[270336/700000] return=9.259 policy_loss=0.0859
+--- Starting Evaluation at step 270336 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[270336] Eval Return: -1.86 | Eval Success: 0.00
+[278528/700000] return=9.071 policy_loss=-0.0075
+[282624/700000] return=14.571 policy_loss=0.0472
+--- Starting Evaluation at step 282624 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[282624] Eval Return: -5.19 | Eval Success: 0.00
+[286720/700000] return=5.406 policy_loss=0.0426
+[290816/700000] return=11.575 policy_loss=0.0054
+--- Starting Evaluation at step 290816 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[290816] Eval Return: -4.07 | Eval Success: 0.00
+[299008/700000] return=4.949 policy_loss=-0.0235
+[303104/700000] return=5.954 policy_loss=0.0152
+--- Starting Evaluation at step 303104 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[303104] Eval Return: -2.59 | Eval Success: 0.00
+[307200/700000] return=6.282 policy_loss=0.0494
+[311296/700000] return=2.151 policy_loss=0.0358
+--- Starting Evaluation at step 311296 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[311296] Eval Return: -3.61 | Eval Success: 0.00
+[315392/700000] return=6.574 policy_loss=-0.0260
+[323584/700000] return=8.609 policy_loss=0.0337
+--- Starting Evaluation at step 323584 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[323584] Eval Return: -3.52 | Eval Success: 0.00
+[327680/700000] return=9.999 policy_loss=-0.0215
+[331776/700000] return=5.616 policy_loss=-0.0207
+--- Starting Evaluation at step 331776 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[331776] Eval Return: 2.10 | Eval Success: 0.00
+[335872/700000] return=7.624 policy_loss=0.0018
+[344064/700000] return=8.178 policy_loss=0.0090
+--- Starting Evaluation at step 344064 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[344064] Eval Return: 5.19 | Eval Success: 0.00
+[348160/700000] return=13.658 policy_loss=0.0214
+[352256/700000] return=18.480 policy_loss=0.0848
+--- Starting Evaluation at step 352256 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[352256] Eval Return: -6.84 | Eval Success: 0.00
+[356352/700000] return=14.633 policy_loss=-0.0056
+[360448/700000] return=9.543 policy_loss=0.0094
+--- Starting Evaluation at step 360448 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[360448] Eval Return: -3.79 | Eval Success: 0.00
+[368640/700000] return=11.728 policy_loss=0.0020
+[372736/700000] return=10.348 policy_loss=0.0244
+--- Starting Evaluation at step 372736 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[372736] Eval Return: 6.94 | Eval Success: 0.00
+[376832/700000] return=12.683 policy_loss=0.0231
+[380928/700000] return=2.433 policy_loss=0.0116
+--- Starting Evaluation at step 380928 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[380928] Eval Return: 2.12 | Eval Success: 0.00
+[385024/700000] return=7.138 policy_loss=0.0297
+[393216/700000] return=12.946 policy_loss=0.0210
+--- Starting Evaluation at step 393216 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[393216] Eval Return: 18.63 | Eval Success: 0.00
+[397312/700000] return=7.897 policy_loss=0.0182
+[401408/700000] return=11.961 policy_loss=0.0424
+--- Starting Evaluation at step 401408 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[401408] Eval Return: 12.18 | Eval Success: 0.00
+[405504/700000] return=6.678 policy_loss=0.0349
+[413696/700000] return=1.544 policy_loss=-0.0032
+--- Starting Evaluation at step 413696 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[413696] Eval Return: 20.01 | Eval Success: 0.00
+[417792/700000] return=10.418 policy_loss=0.0120
+[421888/700000] return=10.155 policy_loss=0.0019
+--- Starting Evaluation at step 421888 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[421888] Eval Return: 19.16 | Eval Success: 0.00
+[425984/700000] return=15.462 policy_loss=0.0318
+[430080/700000] return=9.831 policy_loss=0.0055
+--- Starting Evaluation at step 430080 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[430080] Eval Return: 5.30 | Eval Success: 0.00
+[438272/700000] return=8.470 policy_loss=0.0017
+[442368/700000] return=5.155 policy_loss=0.0745
+--- Starting Evaluation at step 442368 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[442368] Eval Return: 13.96 | Eval Success: 0.00
+[446464/700000] return=7.695 policy_loss=0.0155
+[450560/700000] return=11.892 policy_loss=0.0211
+--- Starting Evaluation at step 450560 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[450560] Eval Return: 9.62 | Eval Success: 0.00
+[458752/700000] return=2.679 policy_loss=0.0150
+[462848/700000] return=9.475 policy_loss=0.0287
+--- Starting Evaluation at step 462848 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[462848] Eval Return: 9.10 | Eval Success: 0.00
+[466944/700000] return=12.535 policy_loss=0.0796
+[471040/700000] return=4.562 policy_loss=0.0884
+--- Starting Evaluation at step 471040 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[471040] Eval Return: 21.68 | Eval Success: 0.00
+[475136/700000] return=0.978 policy_loss=0.0484
+[483328/700000] return=3.334 policy_loss=0.0403
+--- Starting Evaluation at step 483328 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[483328] Eval Return: 9.33 | Eval Success: 0.00
+[487424/700000] return=5.430 policy_loss=0.0087
+[491520/700000] return=5.717 policy_loss=0.0249
+--- Starting Evaluation at step 491520 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[491520] Eval Return: 8.57 | Eval Success: 0.00
+[495616/700000] return=3.391 policy_loss=0.0297
+[503808/700000] return=2.678 policy_loss=0.0225
+--- Starting Evaluation at step 503808 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[503808] Eval Return: 13.26 | Eval Success: 0.00
+[507904/700000] return=5.280 policy_loss=0.0244
+[512000/700000] return=5.114 policy_loss=0.0304
+--- Starting Evaluation at step 512000 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[512000] Eval Return: 8.72 | Eval Success: 0.00
+[516096/700000] return=5.911 policy_loss=0.0290
+[520192/700000] return=3.670 policy_loss=0.0335
+--- Starting Evaluation at step 520192 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[520192] Eval Return: 8.47 | Eval Success: 0.00
+[528384/700000] return=4.821 policy_loss=0.0330
+[532480/700000] return=13.953 policy_loss=0.0150
+--- Starting Evaluation at step 532480 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[532480] Eval Return: 7.25 | Eval Success: 0.00
+[536576/700000] return=4.876 policy_loss=0.0284
+[540672/700000] return=1.540 policy_loss=0.0203
+--- Starting Evaluation at step 540672 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[540672] Eval Return: 13.36 | Eval Success: 0.00
+[548864/700000] return=3.918 policy_loss=0.0352
+[552960/700000] return=8.163 policy_loss=0.0778
+--- Starting Evaluation at step 552960 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[552960] Eval Return: 18.06 | Eval Success: 0.00
+[557056/700000] return=3.755 policy_loss=0.0631
+[561152/700000] return=6.329 policy_loss=-0.0041
+--- Starting Evaluation at step 561152 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[561152] Eval Return: 19.00 | Eval Success: 0.00
+[565248/700000] return=-1.332 policy_loss=0.0062
+[573440/700000] return=4.085 policy_loss=0.0206
+--- Starting Evaluation at step 573440 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[573440] Eval Return: 8.83 | Eval Success: 0.00
+[577536/700000] return=-0.046 policy_loss=0.0216
+[581632/700000] return=8.209 policy_loss=0.0543
+--- Starting Evaluation at step 581632 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[581632] Eval Return: 17.71 | Eval Success: 0.00
+[585728/700000] return=7.120 policy_loss=0.0626
+[593920/700000] return=4.867 policy_loss=0.0365
+--- Starting Evaluation at step 593920 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[593920] Eval Return: 7.98 | Eval Success: 0.00
+[598016/700000] return=-1.461 policy_loss=0.0231
+[602112/700000] return=1.426 policy_loss=0.0035
+--- Starting Evaluation at step 602112 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[602112] Eval Return: 8.05 | Eval Success: 0.00
+[606208/700000] return=-0.065 policy_loss=0.0231
+[610304/700000] return=0.706 policy_loss=0.0279
+--- Starting Evaluation at step 610304 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[610304] Eval Return: 7.40 | Eval Success: 0.00
+[618496/700000] return=0.788 policy_loss=0.0514
+[622592/700000] return=2.119 policy_loss=0.0383
+--- Starting Evaluation at step 622592 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[622592] Eval Return: 15.70 | Eval Success: 0.00
+[626688/700000] return=-3.170 policy_loss=0.0306
+[630784/700000] return=-1.674 policy_loss=0.0334
+--- Starting Evaluation at step 630784 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[630784] Eval Return: 9.19 | Eval Success: 0.00
+[638976/700000] return=-1.345 policy_loss=0.0081
+[643072/700000] return=-2.064 policy_loss=0.0039
+--- Starting Evaluation at step 643072 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[643072] Eval Return: 20.09 | Eval Success: 0.00
+[647168/700000] return=-1.032 policy_loss=0.0765
+[651264/700000] return=-3.462 policy_loss=0.0755
+--- Starting Evaluation at step 651264 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[651264] Eval Return: 15.24 | Eval Success: 0.00
+[655360/700000] return=-0.443 policy_loss=0.0280
+[663552/700000] return=0.258 policy_loss=-0.0086
+--- Starting Evaluation at step 663552 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[663552] Eval Return: 5.73 | Eval Success: 0.00
+[667648/700000] return=-3.237 policy_loss=0.0272
+[671744/700000] return=4.117 policy_loss=0.0039
+--- Starting Evaluation at step 671744 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[671744] Eval Return: 16.92 | Eval Success: 0.00
+[675840/700000] return=-2.490 policy_loss=0.0330
+[684032/700000] return=-0.200 policy_loss=-0.0085
+--- Starting Evaluation at step 684032 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[684032] Eval Return: 14.22 | Eval Success: 0.00
+[688128/700000] return=-5.796 policy_loss=0.0198
+[692224/700000] return=-0.799 policy_loss=-0.0110
+--- Starting Evaluation at step 692224 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[692224] Eval Return: -3.90 | Eval Success: 0.00
+[696320/700000] return=1.942 policy_loss=-0.0055
+[700416/700000] return=1.029 policy_loss=0.0155
+--- Starting Evaluation at step 700416 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[700416] Eval Return: 1.01 | Eval Success: 0.00

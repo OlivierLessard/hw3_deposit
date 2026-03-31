@@ -1,0 +1,30 @@
+{
+    "os": "Linux-5.15.0-139-generic-x86_64-with-glibc2.35",
+    "python": "3.10.19",
+    "heartbeatAt": "2026-03-31T00:36:57.153338",
+    "startedAt": "2026-03-31T00:36:56.402538",
+    "docker": null,
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "gpu_count": 1,
+    "cpu_count": 28,
+    "cuda": null,
+    "args": [
+        "experiment.name=hw3_transformer_grpo_seed0",
+        "r_seed=0",
+        "rl.algorithm=grpo",
+        "sim.task_set=libero_spatial",
+        "sim.eval_tasks=[9]"
+    ],
+    "state": "running",
+    "program": "/playground/hw3/finetune_transformer_policy_wih_rl.py",
+    "codePath": "hw3/finetune_transformer_policy_wih_rl.py",
+    "git": {
+        "remote": "https://github.com/milarobotlearningcourse/robot_learning_2026.git",
+        "commit": "c1311a79a12063ef72276b8eb0201f50ffd5c4c2"
+    },
+    "email": "olivier-lessard@videotron.ca",
+    "root": "/playground",
+    "host": "a513e54960b8",
+    "username": "root",
+    "executable": "/opt/conda/envs/roble/bin/python"
+}

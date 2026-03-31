@@ -1,0 +1,1021 @@
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+/opt/conda/envs/roble/lib/python3.10/site-packages/wandb/sdk/lib/import_hooks.py:246: DeprecationWarning: Deprecated since Python 3.4 and slated for removal in Python 3.12; use importlib.util.find_spec() instead
+  loader = importlib.find_loader(fullname, path)
+[8192/5000000] return=55.646 policy_loss=-0.0645
+[12288/5000000] return=41.904 policy_loss=-0.0341
+[16384/5000000] return=84.033 policy_loss=-0.0181
+[20480/5000000] return=86.355 policy_loss=-0.0170
+[28672/5000000] return=95.885 policy_loss=-0.0316
+[32768/5000000] return=108.359 policy_loss=-0.0087
+[36864/5000000] return=111.518 policy_loss=-0.0119
+[40960/5000000] return=128.931 policy_loss=-0.0166
+[45056/5000000] return=113.092 policy_loss=-0.0153
+[53248/5000000] return=120.162 policy_loss=-0.0258
+[57344/5000000] return=123.762 policy_loss=-0.0333
+[61440/5000000] return=133.223 policy_loss=-0.0286
+[65536/5000000] return=129.400 policy_loss=-0.0213
+[73728/5000000] return=117.916 policy_loss=-0.0188
+[77824/5000000] return=89.834 policy_loss=-0.0250
+[81920/5000000] return=106.785 policy_loss=-0.0154
+[86016/5000000] return=121.928 policy_loss=-0.0204
+[90112/5000000] return=106.488 policy_loss=-0.0195
+[98304/5000000] return=131.702 policy_loss=-0.0259
+[102400/5000000] return=120.233 policy_loss=-0.0101
+--- Starting Evaluation at step 102400 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[2026-03-24 20:33:34,816][py.warnings][WARNING] - /opt/conda/envs/roble/lib/python3.10/site-packages/moviepy/video/fx/painting.py:7: DeprecationWarning: Please import `sobel` from the `scipy.ndimage` namespace; the `scipy.ndimage.filters` namespace is deprecated and will be removed in SciPy 2.0.0.
+  from scipy.ndimage.filters import sobel
+[102400] Eval Return: 219.57 | Eval Success: 0.00
+[106496/5000000] return=126.128 policy_loss=-0.0151
+[110592/5000000] return=121.092 policy_loss=-0.0157
+[118784/5000000] return=100.699 policy_loss=-0.0133
+[122880/5000000] return=108.997 policy_loss=-0.0021
+[126976/5000000] return=128.140 policy_loss=-0.0188
+[131072/5000000] return=117.913 policy_loss=-0.0051
+[135168/5000000] return=114.251 policy_loss=-0.0064
+[143360/5000000] return=117.261 policy_loss=0.0044
+[147456/5000000] return=111.666 policy_loss=-0.0080
+[151552/5000000] return=134.281 policy_loss=0.0084
+[155648/5000000] return=114.344 policy_loss=-0.0082
+[163840/5000000] return=115.256 policy_loss=-0.0113
+[167936/5000000] return=117.872 policy_loss=-0.0069
+[172032/5000000] return=101.600 policy_loss=-0.0213
+[176128/5000000] return=94.452 policy_loss=-0.0076
+[180224/5000000] return=94.448 policy_loss=-0.0228
+[188416/5000000] return=107.399 policy_loss=-0.0259
+[192512/5000000] return=115.321 policy_loss=-0.0270
+[196608/5000000] return=107.121 policy_loss=-0.0165
+[200704/5000000] return=117.102 policy_loss=-0.0202
+--- Starting Evaluation at step 200704 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[200704] Eval Return: 143.56 | Eval Success: 0.00
+[208896/5000000] return=109.237 policy_loss=-0.0146
+[212992/5000000] return=102.291 policy_loss=-0.0144
+[217088/5000000] return=128.357 policy_loss=-0.0170
+[221184/5000000] return=109.398 policy_loss=-0.0076
+[225280/5000000] return=105.493 policy_loss=0.0035
+[233472/5000000] return=123.725 policy_loss=0.0000
+[237568/5000000] return=96.294 policy_loss=0.0081
+[241664/5000000] return=138.813 policy_loss=-0.0260
+[245760/5000000] return=113.251 policy_loss=-0.0162
+[253952/5000000] return=113.142 policy_loss=-0.0052
+[258048/5000000] return=124.884 policy_loss=-0.0224
+[262144/5000000] return=129.750 policy_loss=-0.0133
+[266240/5000000] return=135.961 policy_loss=-0.0167
+[270336/5000000] return=135.980 policy_loss=0.0146
+[278528/5000000] return=106.606 policy_loss=-0.0120
+[282624/5000000] return=114.888 policy_loss=-0.0064
+[286720/5000000] return=125.680 policy_loss=-0.0100
+[290816/5000000] return=136.978 policy_loss=-0.0103
+[299008/5000000] return=130.673 policy_loss=-0.0144
+[303104/5000000] return=135.378 policy_loss=-0.0035
+--- Starting Evaluation at step 303104 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[303104] Eval Return: 157.38 | Eval Success: 0.00
+[307200/5000000] return=145.779 policy_loss=-0.0107
+[311296/5000000] return=149.834 policy_loss=-0.0032
+[315392/5000000] return=139.846 policy_loss=-0.0046
+[323584/5000000] return=144.504 policy_loss=-0.0169
+[327680/5000000] return=117.416 policy_loss=-0.0029
+[331776/5000000] return=130.735 policy_loss=0.0090
+[335872/5000000] return=147.649 policy_loss=-0.0134
+[344064/5000000] return=128.461 policy_loss=-0.0123
+[348160/5000000] return=119.433 policy_loss=-0.0041
+[352256/5000000] return=137.450 policy_loss=-0.0069
+[356352/5000000] return=117.957 policy_loss=-0.0047
+[360448/5000000] return=133.521 policy_loss=-0.0126
+[368640/5000000] return=150.013 policy_loss=-0.0125
+[372736/5000000] return=138.628 policy_loss=-0.0089
+[376832/5000000] return=147.435 policy_loss=-0.0085
+[380928/5000000] return=149.362 policy_loss=-0.0135
+[385024/5000000] return=134.545 policy_loss=-0.0110
+[393216/5000000] return=163.267 policy_loss=-0.0205
+[397312/5000000] return=133.323 policy_loss=-0.0069
+[401408/5000000] return=141.851 policy_loss=-0.0134
+--- Starting Evaluation at step 401408 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[401408] Eval Return: 198.21 | Eval Success: 0.00
+[405504/5000000] return=137.917 policy_loss=-0.0202
+[413696/5000000] return=142.175 policy_loss=-0.0013
+[417792/5000000] return=127.461 policy_loss=-0.0087
+[421888/5000000] return=137.227 policy_loss=-0.0040
+[425984/5000000] return=118.455 policy_loss=-0.0149
+[430080/5000000] return=111.337 policy_loss=-0.0282
+[438272/5000000] return=120.597 policy_loss=-0.0145
+[442368/5000000] return=108.378 policy_loss=-0.0160
+[446464/5000000] return=94.284 policy_loss=-0.0174
+[450560/5000000] return=134.959 policy_loss=-0.0084
+[458752/5000000] return=110.052 policy_loss=-0.0056
+[462848/5000000] return=147.939 policy_loss=-0.0140
+[466944/5000000] return=117.969 policy_loss=0.0062
+[471040/5000000] return=122.731 policy_loss=0.0634
+[475136/5000000] return=143.506 policy_loss=-0.0021
+[483328/5000000] return=140.907 policy_loss=-0.0132
+[487424/5000000] return=145.683 policy_loss=-0.0064
+[491520/5000000] return=141.897 policy_loss=-0.0181
+[495616/5000000] return=132.417 policy_loss=-0.0018
+[503808/5000000] return=142.741 policy_loss=-0.0049
+--- Starting Evaluation at step 503808 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[503808] Eval Return: 214.09 | Eval Success: 0.00
+[507904/5000000] return=132.179 policy_loss=0.0147
+[512000/5000000] return=178.286 policy_loss=-0.0114
+[516096/5000000] return=140.915 policy_loss=-0.0016
+[520192/5000000] return=135.631 policy_loss=-0.0129
+[528384/5000000] return=139.850 policy_loss=-0.0044
+[532480/5000000] return=127.292 policy_loss=-0.0204
+[536576/5000000] return=118.900 policy_loss=-0.0092
+[540672/5000000] return=140.152 policy_loss=-0.0052
+[548864/5000000] return=101.668 policy_loss=-0.0161
+[552960/5000000] return=138.089 policy_loss=-0.0023
+[557056/5000000] return=126.401 policy_loss=-0.0413
+[561152/5000000] return=136.384 policy_loss=-0.0066
+[565248/5000000] return=143.590 policy_loss=-0.0034
+[573440/5000000] return=142.095 policy_loss=-0.0085
+[577536/5000000] return=165.997 policy_loss=-0.0163
+[581632/5000000] return=127.588 policy_loss=-0.0124
+[585728/5000000] return=163.992 policy_loss=0.0044
+[593920/5000000] return=149.476 policy_loss=-0.0070
+[598016/5000000] return=108.155 policy_loss=0.0001
+[602112/5000000] return=122.665 policy_loss=-0.0036
+--- Starting Evaluation at step 602112 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[602112] Eval Return: 183.38 | Eval Success: 0.00
+[606208/5000000] return=107.332 policy_loss=0.0116
+[610304/5000000] return=133.609 policy_loss=-0.0115
+[618496/5000000] return=137.287 policy_loss=-0.0047
+[622592/5000000] return=144.619 policy_loss=-0.0166
+[626688/5000000] return=126.742 policy_loss=0.0058
+[630784/5000000] return=124.311 policy_loss=-0.0117
+[638976/5000000] return=114.269 policy_loss=-0.0173
+[643072/5000000] return=113.633 policy_loss=-0.0026
+[647168/5000000] return=128.425 policy_loss=-0.0073
+[651264/5000000] return=135.054 policy_loss=-0.0197
+[655360/5000000] return=142.294 policy_loss=-0.0067
+[663552/5000000] return=96.173 policy_loss=-0.0297
+[667648/5000000] return=131.231 policy_loss=-0.0194
+[671744/5000000] return=113.010 policy_loss=-0.0177
+[675840/5000000] return=103.879 policy_loss=-0.0122
+[684032/5000000] return=129.880 policy_loss=0.0027
+[688128/5000000] return=125.372 policy_loss=-0.0174
+[692224/5000000] return=118.342 policy_loss=-0.0043
+[696320/5000000] return=140.932 policy_loss=-0.0360
+[700416/5000000] return=104.434 policy_loss=-0.0184
+--- Starting Evaluation at step 700416 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[700416] Eval Return: 180.49 | Eval Success: 0.00
+[708608/5000000] return=105.854 policy_loss=-0.0041
+[712704/5000000] return=110.579 policy_loss=-0.0169
+[716800/5000000] return=108.995 policy_loss=-0.0076
+[720896/5000000] return=118.197 policy_loss=-0.0179
+[729088/5000000] return=106.750 policy_loss=0.0332
+[733184/5000000] return=104.988 policy_loss=-0.0306
+[737280/5000000] return=105.455 policy_loss=-0.0093
+[741376/5000000] return=120.461 policy_loss=-0.0209
+[745472/5000000] return=86.947 policy_loss=-0.0231
+[753664/5000000] return=109.787 policy_loss=-0.0263
+[757760/5000000] return=101.578 policy_loss=-0.0228
+[761856/5000000] return=114.638 policy_loss=-0.0116
+[765952/5000000] return=106.311 policy_loss=-0.0133
+[770048/5000000] return=103.262 policy_loss=-0.0253
+[778240/5000000] return=81.476 policy_loss=-0.0111
+[782336/5000000] return=80.961 policy_loss=-0.0249
+[786432/5000000] return=115.177 policy_loss=-0.0163
+[790528/5000000] return=98.264 policy_loss=-0.0247
+[798720/5000000] return=83.359 policy_loss=-0.0346
+[802816/5000000] return=125.152 policy_loss=-0.0335
+--- Starting Evaluation at step 802816 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[802816] Eval Return: 195.21 | Eval Success: 0.00
+[806912/5000000] return=118.069 policy_loss=-0.0194
+[811008/5000000] return=98.807 policy_loss=-0.0218
+[815104/5000000] return=113.266 policy_loss=-0.0193
+[823296/5000000] return=95.177 policy_loss=0.0130
+[827392/5000000] return=85.839 policy_loss=-0.0024
+[831488/5000000] return=87.851 policy_loss=-0.0327
+[835584/5000000] return=93.917 policy_loss=-0.0412
+[843776/5000000] return=107.590 policy_loss=-0.0351
+[847872/5000000] return=95.370 policy_loss=-0.0300
+[851968/5000000] return=108.501 policy_loss=-0.0185
+[856064/5000000] return=107.552 policy_loss=-0.0174
+[860160/5000000] return=104.904 policy_loss=-0.0163
+[868352/5000000] return=106.787 policy_loss=-0.0184
+[872448/5000000] return=112.481 policy_loss=-0.0248
+[876544/5000000] return=109.336 policy_loss=-0.0144
+[880640/5000000] return=115.588 policy_loss=-0.0172
+[888832/5000000] return=132.013 policy_loss=-0.0028
+[892928/5000000] return=115.586 policy_loss=-0.0106
+[897024/5000000] return=128.390 policy_loss=-0.0195
+[901120/5000000] return=119.973 policy_loss=-0.0050
+--- Starting Evaluation at step 901120 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[901120] Eval Return: 204.10 | Eval Success: 0.00
+[905216/5000000] return=111.112 policy_loss=-0.0215
+[913408/5000000] return=114.202 policy_loss=-0.0139
+[917504/5000000] return=112.096 policy_loss=-0.0192
+[921600/5000000] return=96.454 policy_loss=-0.0102
+[925696/5000000] return=101.400 policy_loss=-0.0233
+[933888/5000000] return=121.783 policy_loss=-0.0301
+[937984/5000000] return=108.600 policy_loss=-0.0177
+[942080/5000000] return=117.320 policy_loss=-0.0154
+[946176/5000000] return=103.935 policy_loss=-0.0130
+[950272/5000000] return=96.277 policy_loss=-0.0227
+[958464/5000000] return=103.598 policy_loss=-0.0233
+[962560/5000000] return=110.730 policy_loss=-0.0164
+[966656/5000000] return=103.601 policy_loss=-0.0300
+[970752/5000000] return=106.397 policy_loss=-0.0290
+[978944/5000000] return=110.865 policy_loss=-0.0086
+[983040/5000000] return=92.620 policy_loss=-0.0070
+[987136/5000000] return=113.278 policy_loss=-0.0242
+[991232/5000000] return=107.220 policy_loss=-0.0175
+[995328/5000000] return=104.453 policy_loss=-0.0073
+[1003520/5000000] return=111.288 policy_loss=0.0018
+--- Starting Evaluation at step 1003520 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[1003520] Eval Return: 211.69 | Eval Success: 0.00
+[1007616/5000000] return=102.326 policy_loss=-0.0265
+[1011712/5000000] return=80.386 policy_loss=-0.0167
+[1015808/5000000] return=101.385 policy_loss=-0.0270
+[1024000/5000000] return=115.957 policy_loss=-0.0015
+[1028096/5000000] return=95.628 policy_loss=-0.0289
+[1032192/5000000] return=121.155 policy_loss=-0.0206
+[1036288/5000000] return=87.973 policy_loss=-0.0131
+[1040384/5000000] return=113.563 policy_loss=-0.0160
+[1048576/5000000] return=109.695 policy_loss=-0.0234
+[1052672/5000000] return=104.955 policy_loss=-0.0163
+[1056768/5000000] return=118.335 policy_loss=-0.0039
+[1060864/5000000] return=93.421 policy_loss=-0.0181
+[1069056/5000000] return=81.037 policy_loss=-0.0074
+[1073152/5000000] return=106.019 policy_loss=-0.0159
+[1077248/5000000] return=108.562 policy_loss=-0.0072
+[1081344/5000000] return=129.073 policy_loss=-0.0173
+[1085440/5000000] return=119.051 policy_loss=-0.0271
+[1093632/5000000] return=82.317 policy_loss=-0.0212
+[1097728/5000000] return=92.181 policy_loss=-0.0133
+[1101824/5000000] return=106.850 policy_loss=-0.0021
+--- Starting Evaluation at step 1101824 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[1101824] Eval Return: 165.15 | Eval Success: 0.00
+[1105920/5000000] return=114.840 policy_loss=-0.0270
+[1110016/5000000] return=100.472 policy_loss=-0.0206
+[1118208/5000000] return=73.895 policy_loss=-0.0221
+[1122304/5000000] return=83.713 policy_loss=-0.0164
+[1126400/5000000] return=98.103 policy_loss=-0.0152
+[1130496/5000000] return=137.692 policy_loss=-0.0167
+[1138688/5000000] return=111.241 policy_loss=-0.0147
+[1142784/5000000] return=87.899 policy_loss=-0.0164
+[1146880/5000000] return=124.963 policy_loss=-0.0131
+[1150976/5000000] return=111.162 policy_loss=-0.0109
+[1155072/5000000] return=128.628 policy_loss=-0.0197
+[1163264/5000000] return=83.297 policy_loss=-0.0205
+[1167360/5000000] return=102.719 policy_loss=-0.0205
+[1171456/5000000] return=114.645 policy_loss=-0.0151
+[1175552/5000000] return=89.809 policy_loss=-0.0080
+[1183744/5000000] return=112.582 policy_loss=-0.0140
+[1187840/5000000] return=93.239 policy_loss=-0.0239
+[1191936/5000000] return=104.196 policy_loss=-0.0118
+[1196032/5000000] return=85.409 policy_loss=-0.0146
+[1200128/5000000] return=129.535 policy_loss=-0.0171
+--- Starting Evaluation at step 1200128 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[1200128] Eval Return: 146.09 | Eval Success: 0.00
+[1208320/5000000] return=103.583 policy_loss=-0.0096
+[1212416/5000000] return=105.902 policy_loss=-0.0124
+[1216512/5000000] return=92.496 policy_loss=-0.0124
+[1220608/5000000] return=81.651 policy_loss=-0.0228
+[1228800/5000000] return=92.000 policy_loss=-0.0137
+[1232896/5000000] return=85.971 policy_loss=-0.0068
+[1236992/5000000] return=75.367 policy_loss=-0.0074
+[1241088/5000000] return=85.490 policy_loss=-0.0220
+[1245184/5000000] return=76.384 policy_loss=-0.0206
+[1253376/5000000] return=110.801 policy_loss=-0.0359
+[1257472/5000000] return=90.542 policy_loss=-0.0294
+[1261568/5000000] return=85.066 policy_loss=-0.0298
+[1265664/5000000] return=101.372 policy_loss=-0.0202
+[1273856/5000000] return=98.984 policy_loss=-0.0167
+[1277952/5000000] return=114.438 policy_loss=-0.0299
+[1282048/5000000] return=109.430 policy_loss=-0.0207
+[1286144/5000000] return=92.022 policy_loss=-0.0169
+[1290240/5000000] return=72.606 policy_loss=-0.0138
+[1298432/5000000] return=99.675 policy_loss=-0.0200
+[1302528/5000000] return=97.351 policy_loss=-0.0224
+--- Starting Evaluation at step 1302528 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[1302528] Eval Return: 131.67 | Eval Success: 0.00
+[1306624/5000000] return=72.625 policy_loss=-0.0249
+[1310720/5000000] return=101.993 policy_loss=-0.0003
+[1318912/5000000] return=87.736 policy_loss=-0.0264
+[1323008/5000000] return=107.507 policy_loss=-0.0210
+[1327104/5000000] return=92.892 policy_loss=-0.0136
+[1331200/5000000] return=85.449 policy_loss=-0.0230
+[1335296/5000000] return=105.067 policy_loss=-0.0085
+[1343488/5000000] return=108.414 policy_loss=-0.0043
+[1347584/5000000] return=119.033 policy_loss=-0.0188
+[1351680/5000000] return=105.414 policy_loss=-0.0091
+[1355776/5000000] return=108.076 policy_loss=-0.0033
+[1363968/5000000] return=69.999 policy_loss=-0.0174
+[1368064/5000000] return=82.865 policy_loss=-0.0207
+[1372160/5000000] return=78.917 policy_loss=-0.0167
+[1376256/5000000] return=77.714 policy_loss=-0.0163
+[1380352/5000000] return=87.488 policy_loss=-0.0182
+[1388544/5000000] return=118.940 policy_loss=-0.0146
+[1392640/5000000] return=80.220 policy_loss=-0.0098
+[1396736/5000000] return=84.612 policy_loss=-0.0180
+[1400832/5000000] return=87.636 policy_loss=-0.0105
+--- Starting Evaluation at step 1400832 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[1400832] Eval Return: 104.45 | Eval Success: 0.00
+[1409024/5000000] return=104.632 policy_loss=-0.0161
+[1413120/5000000] return=80.485 policy_loss=-0.0061
+[1417216/5000000] return=111.492 policy_loss=-0.0035
+[1421312/5000000] return=64.358 policy_loss=-0.0171
+[1425408/5000000] return=72.062 policy_loss=-0.0103
+[1433600/5000000] return=90.727 policy_loss=-0.0264
+[1437696/5000000] return=91.171 policy_loss=-0.0249
+[1441792/5000000] return=79.120 policy_loss=-0.0387
+[1445888/5000000] return=97.315 policy_loss=-0.0169
+[1454080/5000000] return=105.965 policy_loss=-0.0184
+[1458176/5000000] return=84.225 policy_loss=-0.0336
+[1462272/5000000] return=85.727 policy_loss=-0.0119
+[1466368/5000000] return=77.815 policy_loss=-0.0197
+[1470464/5000000] return=100.942 policy_loss=-0.0141
+[1478656/5000000] return=89.804 policy_loss=-0.0157
+[1482752/5000000] return=101.954 policy_loss=-0.0066
+[1486848/5000000] return=88.289 policy_loss=-0.0254
+[1490944/5000000] return=92.321 policy_loss=-0.0075
+[1495040/5000000] return=130.683 policy_loss=-0.0162
+[1503232/5000000] return=82.729 policy_loss=-0.0174
+--- Starting Evaluation at step 1503232 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[1503232] Eval Return: 211.63 | Eval Success: 0.00
+[1507328/5000000] return=79.083 policy_loss=-0.0199
+[1511424/5000000] return=89.959 policy_loss=-0.0190
+[1515520/5000000] return=121.954 policy_loss=-0.0146
+[1523712/5000000] return=90.458 policy_loss=-0.0138
+[1527808/5000000] return=118.717 policy_loss=-0.0243
+[1531904/5000000] return=92.640 policy_loss=-0.0109
+[1536000/5000000] return=92.125 policy_loss=-0.0085
+[1540096/5000000] return=114.956 policy_loss=-0.0227
+[1548288/5000000] return=51.861 policy_loss=-0.0212
+[1552384/5000000] return=73.361 policy_loss=-0.0207
+[1556480/5000000] return=66.971 policy_loss=-0.0115
+[1560576/5000000] return=114.741 policy_loss=-0.0127
+[1568768/5000000] return=88.199 policy_loss=-0.0181
+[1572864/5000000] return=85.363 policy_loss=-0.0270
+[1576960/5000000] return=97.340 policy_loss=-0.0356
+[1581056/5000000] return=81.793 policy_loss=-0.0171
+[1585152/5000000] return=95.428 policy_loss=-0.0132
+[1593344/5000000] return=74.686 policy_loss=-0.0177
+[1597440/5000000] return=95.761 policy_loss=-0.0179
+[1601536/5000000] return=101.139 policy_loss=-0.0193
+--- Starting Evaluation at step 1601536 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[1601536] Eval Return: 223.01 | Eval Success: 0.00
+[1605632/5000000] return=120.992 policy_loss=-0.0277
+[1613824/5000000] return=112.480 policy_loss=-0.0071
+[1617920/5000000] return=93.686 policy_loss=-0.0321
+[1622016/5000000] return=86.965 policy_loss=-0.0216
+[1626112/5000000] return=109.605 policy_loss=-0.0171
+[1630208/5000000] return=84.105 policy_loss=-0.0331
+[1638400/5000000] return=92.276 policy_loss=-0.0082
+[1642496/5000000] return=103.118 policy_loss=-0.0116
+[1646592/5000000] return=100.146 policy_loss=-0.0045
+[1650688/5000000] return=109.232 policy_loss=-0.0113
+[1658880/5000000] return=111.277 policy_loss=-0.0041
+[1662976/5000000] return=64.537 policy_loss=-0.0216
+[1667072/5000000] return=103.354 policy_loss=-0.0059
+[1671168/5000000] return=105.603 policy_loss=-0.0161
+[1675264/5000000] return=84.734 policy_loss=-0.0314
+[1683456/5000000] return=99.733 policy_loss=-0.0114
+[1687552/5000000] return=78.536 policy_loss=-0.0115
+[1691648/5000000] return=73.154 policy_loss=-0.0116
+[1695744/5000000] return=74.344 policy_loss=-0.0219
+[1703936/5000000] return=110.083 policy_loss=-0.0121
+--- Starting Evaluation at step 1703936 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[1703936] Eval Return: 123.30 | Eval Success: 0.00
+[1708032/5000000] return=82.422 policy_loss=-0.0236
+[1712128/5000000] return=82.564 policy_loss=-0.0246
+[1716224/5000000] return=100.233 policy_loss=-0.0086
+[1720320/5000000] return=86.774 policy_loss=0.0073
+[1728512/5000000] return=99.499 policy_loss=-0.0251
+[1732608/5000000] return=88.722 policy_loss=-0.0164
+[1736704/5000000] return=95.761 policy_loss=-0.0127
+[1740800/5000000] return=97.212 policy_loss=-0.0003
+[1748992/5000000] return=75.555 policy_loss=-0.0167
+[1753088/5000000] return=102.640 policy_loss=0.0048
+[1757184/5000000] return=60.711 policy_loss=0.0235
+[1761280/5000000] return=105.706 policy_loss=-0.0009
+[1765376/5000000] return=71.410 policy_loss=0.0007
+[1773568/5000000] return=84.664 policy_loss=-0.0208
+[1777664/5000000] return=66.066 policy_loss=-0.0300
+[1781760/5000000] return=81.681 policy_loss=-0.0226
+[1785856/5000000] return=72.232 policy_loss=-0.0181
+[1794048/5000000] return=78.045 policy_loss=-0.0195
+[1798144/5000000] return=83.289 policy_loss=-0.0075
+[1802240/5000000] return=83.963 policy_loss=-0.0104
+--- Starting Evaluation at step 1802240 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[1802240] Eval Return: 224.21 | Eval Success: 0.00
+[1806336/5000000] return=113.699 policy_loss=0.0094
+[1810432/5000000] return=76.589 policy_loss=-0.0035
+[1818624/5000000] return=105.393 policy_loss=0.0118
+[1822720/5000000] return=95.869 policy_loss=-0.0076
+[1826816/5000000] return=98.562 policy_loss=0.0093
+[1830912/5000000] return=82.384 policy_loss=-0.0038
+[1835008/5000000] return=76.724 policy_loss=-0.0184
+[1843200/5000000] return=64.306 policy_loss=-0.0129
+[1847296/5000000] return=79.011 policy_loss=-0.0202
+[1851392/5000000] return=80.966 policy_loss=-0.0234
+[1855488/5000000] return=83.791 policy_loss=0.0035
+[1863680/5000000] return=65.257 policy_loss=-0.0280
+[1867776/5000000] return=77.191 policy_loss=-0.0247
+[1871872/5000000] return=75.060 policy_loss=-0.0138
+[1875968/5000000] return=75.904 policy_loss=-0.0318
+[1880064/5000000] return=72.667 policy_loss=-0.0190
+[1888256/5000000] return=65.690 policy_loss=-0.0177
+[1892352/5000000] return=70.139 policy_loss=-0.0272
+[1896448/5000000] return=104.753 policy_loss=-0.0374
+[1900544/5000000] return=77.174 policy_loss=-0.0257
+--- Starting Evaluation at step 1900544 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[1900544] Eval Return: 32.72 | Eval Success: 0.00
+[1908736/5000000] return=73.383 policy_loss=-0.0150
+[1912832/5000000] return=73.732 policy_loss=-0.0112
+[1916928/5000000] return=69.290 policy_loss=-0.0337
+[1921024/5000000] return=65.779 policy_loss=-0.0306
+[1925120/5000000] return=76.671 policy_loss=-0.0343
+[1933312/5000000] return=83.481 policy_loss=-0.0312
+[1937408/5000000] return=87.783 policy_loss=-0.0389
+[1941504/5000000] return=81.527 policy_loss=-0.0298
+[1945600/5000000] return=71.722 policy_loss=-0.0518
+[1953792/5000000] return=84.508 policy_loss=-0.0289
+[1957888/5000000] return=86.707 policy_loss=-0.0260
+[1961984/5000000] return=90.150 policy_loss=-0.0253
+[1966080/5000000] return=85.097 policy_loss=-0.0203
+[1970176/5000000] return=75.696 policy_loss=-0.0169
+[1978368/5000000] return=81.515 policy_loss=-0.0219
+[1982464/5000000] return=64.769 policy_loss=-0.0230
+[1986560/5000000] return=54.357 policy_loss=-0.0297
+[1990656/5000000] return=85.353 policy_loss=-0.0379
+[1998848/5000000] return=71.910 policy_loss=-0.0381
+[2002944/5000000] return=68.658 policy_loss=-0.0202
+--- Starting Evaluation at step 2002944 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[2002944] Eval Return: 127.95 | Eval Success: 0.00
+[2007040/5000000] return=90.194 policy_loss=-0.0311
+[2011136/5000000] return=72.377 policy_loss=-0.0269
+[2015232/5000000] return=92.157 policy_loss=-0.0208
+[2023424/5000000] return=79.392 policy_loss=-0.0214
+[2027520/5000000] return=97.234 policy_loss=-0.0206
+[2031616/5000000] return=90.590 policy_loss=-0.0337
+[2035712/5000000] return=86.601 policy_loss=-0.0268
+[2043904/5000000] return=84.031 policy_loss=-0.0267
+[2048000/5000000] return=94.280 policy_loss=-0.0290
+[2052096/5000000] return=87.046 policy_loss=-0.0341
+[2056192/5000000] return=90.221 policy_loss=-0.0333
+[2060288/5000000] return=95.746 policy_loss=-0.0240
+[2068480/5000000] return=82.283 policy_loss=-0.0188
+[2072576/5000000] return=78.283 policy_loss=-0.0257
+[2076672/5000000] return=81.094 policy_loss=-0.0324
+[2080768/5000000] return=78.796 policy_loss=-0.0324
+[2088960/5000000] return=91.996 policy_loss=-0.0328
+[2093056/5000000] return=79.228 policy_loss=-0.0392
+[2097152/5000000] return=107.162 policy_loss=-0.0374
+[2101248/5000000] return=87.149 policy_loss=-0.0231
+--- Starting Evaluation at step 2101248 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[2101248] Eval Return: 107.80 | Eval Success: 0.00
+[2105344/5000000] return=77.335 policy_loss=-0.0321
+[2113536/5000000] return=90.553 policy_loss=-0.0272
+[2117632/5000000] return=92.516 policy_loss=-0.0207
+[2121728/5000000] return=94.387 policy_loss=-0.0435
+[2125824/5000000] return=85.891 policy_loss=-0.0327
+[2134016/5000000] return=81.143 policy_loss=-0.0267
+[2138112/5000000] return=79.406 policy_loss=-0.0398
+[2142208/5000000] return=82.528 policy_loss=-0.0215
+[2146304/5000000] return=102.693 policy_loss=-0.0262
+[2150400/5000000] return=94.412 policy_loss=-0.0377
+[2158592/5000000] return=76.562 policy_loss=-0.0257
+[2162688/5000000] return=89.891 policy_loss=-0.0312
+[2166784/5000000] return=97.549 policy_loss=-0.0284
+[2170880/5000000] return=68.941 policy_loss=-0.0312
+[2179072/5000000] return=75.160 policy_loss=-0.0306
+[2183168/5000000] return=69.373 policy_loss=-0.0173
+[2187264/5000000] return=57.372 policy_loss=-0.0295
+[2191360/5000000] return=57.711 policy_loss=-0.0404
+[2195456/5000000] return=78.007 policy_loss=-0.0393
+[2203648/5000000] return=73.161 policy_loss=-0.0248
+--- Starting Evaluation at step 2203648 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[2203648] Eval Return: 19.26 | Eval Success: 0.00
+[2207744/5000000] return=81.869 policy_loss=-0.0376
+[2211840/5000000] return=85.361 policy_loss=-0.0178
+[2215936/5000000] return=71.813 policy_loss=-0.0256
+[2220032/5000000] return=82.884 policy_loss=-0.0290
+[2228224/5000000] return=77.140 policy_loss=0.0068
+[2232320/5000000] return=79.313 policy_loss=-0.0237
+[2236416/5000000] return=79.229 policy_loss=-0.0296
+[2240512/5000000] return=93.417 policy_loss=-0.0331
+[2248704/5000000] return=80.620 policy_loss=-0.0376
+[2252800/5000000] return=84.697 policy_loss=-0.0216
+[2256896/5000000] return=83.234 policy_loss=-0.0289
+[2260992/5000000] return=83.648 policy_loss=-0.0143
+[2265088/5000000] return=80.648 policy_loss=-0.0184
+[2273280/5000000] return=75.190 policy_loss=-0.0277
+[2277376/5000000] return=79.781 policy_loss=-0.0314
+[2281472/5000000] return=77.847 policy_loss=-0.0245
+[2285568/5000000] return=102.568 policy_loss=-0.0256
+[2293760/5000000] return=97.494 policy_loss=-0.0281
+[2297856/5000000] return=86.239 policy_loss=-0.0220
+[2301952/5000000] return=93.304 policy_loss=-0.0235
+--- Starting Evaluation at step 2301952 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[2301952] Eval Return: 45.04 | Eval Success: 0.00
+[2306048/5000000] return=89.354 policy_loss=-0.0194
+[2310144/5000000] return=79.799 policy_loss=-0.0257
+[2318336/5000000] return=87.612 policy_loss=-0.0261
+[2322432/5000000] return=91.266 policy_loss=-0.0272
+[2326528/5000000] return=63.827 policy_loss=-0.0297
+[2330624/5000000] return=87.897 policy_loss=-0.0222
+[2338816/5000000] return=75.940 policy_loss=-0.0176
+[2342912/5000000] return=91.899 policy_loss=-0.0178
+[2347008/5000000] return=73.305 policy_loss=-0.0148
+[2351104/5000000] return=94.750 policy_loss=-0.0297
+[2355200/5000000] return=85.462 policy_loss=-0.0276
+[2363392/5000000] return=101.416 policy_loss=-0.0228
+[2367488/5000000] return=93.249 policy_loss=-0.0191
+[2371584/5000000] return=95.411 policy_loss=-0.0255
+[2375680/5000000] return=85.363 policy_loss=-0.0172
+[2383872/5000000] return=90.425 policy_loss=-0.0349
+[2387968/5000000] return=90.850 policy_loss=-0.0180
+[2392064/5000000] return=74.423 policy_loss=-0.0228
+[2396160/5000000] return=85.199 policy_loss=-0.0333
+[2400256/5000000] return=95.244 policy_loss=-0.0335
+--- Starting Evaluation at step 2400256 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[2400256] Eval Return: 54.83 | Eval Success: 0.00
+[2408448/5000000] return=74.053 policy_loss=-0.0212
+[2412544/5000000] return=87.420 policy_loss=-0.0282
+[2416640/5000000] return=95.636 policy_loss=-0.0295
+[2420736/5000000] return=76.343 policy_loss=-0.0314
+[2428928/5000000] return=77.257 policy_loss=-0.0269
+[2433024/5000000] return=75.011 policy_loss=-0.0317
+[2437120/5000000] return=86.683 policy_loss=-0.0295
+[2441216/5000000] return=88.248 policy_loss=-0.0413
+[2445312/5000000] return=82.284 policy_loss=-0.0404
+[2453504/5000000] return=66.641 policy_loss=-0.0216
+[2457600/5000000] return=100.061 policy_loss=-0.0250
+[2461696/5000000] return=77.224 policy_loss=-0.0328
+[2465792/5000000] return=91.456 policy_loss=-0.0344
+[2473984/5000000] return=98.896 policy_loss=-0.0420
+[2478080/5000000] return=89.836 policy_loss=-0.0400
+[2482176/5000000] return=77.534 policy_loss=-0.0316
+[2486272/5000000] return=82.061 policy_loss=-0.0278
+[2490368/5000000] return=73.650 policy_loss=-0.0222
+[2498560/5000000] return=76.771 policy_loss=-0.0394
+[2502656/5000000] return=86.655 policy_loss=-0.0391
+--- Starting Evaluation at step 2502656 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[2502656] Eval Return: 114.65 | Eval Success: 0.00
+[2506752/5000000] return=86.586 policy_loss=-0.0294
+[2510848/5000000] return=84.419 policy_loss=-0.0339
+[2519040/5000000] return=69.108 policy_loss=-0.0359
+[2523136/5000000] return=93.988 policy_loss=-0.0398
+[2527232/5000000] return=83.730 policy_loss=-0.0340
+[2531328/5000000] return=83.851 policy_loss=-0.0289
+[2535424/5000000] return=59.358 policy_loss=-0.0366
+[2543616/5000000] return=78.311 policy_loss=-0.0310
+[2547712/5000000] return=88.608 policy_loss=-0.0322
+[2551808/5000000] return=93.579 policy_loss=-0.0401
+[2555904/5000000] return=73.412 policy_loss=-0.0294
+[2560000/5000000] return=70.390 policy_loss=-0.0307
+[2568192/5000000] return=86.954 policy_loss=-0.0258
+[2572288/5000000] return=90.682 policy_loss=-0.0442
+[2576384/5000000] return=84.457 policy_loss=-0.0522
+[2580480/5000000] return=82.693 policy_loss=-0.0285
+[2588672/5000000] return=92.950 policy_loss=-0.0244
+[2592768/5000000] return=87.704 policy_loss=-0.0442
+[2596864/5000000] return=65.058 policy_loss=-0.0317
+[2600960/5000000] return=81.313 policy_loss=-0.0313
+--- Starting Evaluation at step 2600960 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[2600960] Eval Return: 132.62 | Eval Success: 0.00
+[2605056/5000000] return=76.901 policy_loss=-0.0347
+[2613248/5000000] return=81.731 policy_loss=-0.0423
+[2617344/5000000] return=74.512 policy_loss=-0.0368
+[2621440/5000000] return=83.411 policy_loss=-0.0342
+[2625536/5000000] return=63.240 policy_loss=-0.0356
+[2633728/5000000] return=75.646 policy_loss=-0.0357
+[2637824/5000000] return=81.291 policy_loss=-0.0297
+[2641920/5000000] return=85.641 policy_loss=-0.0239
+[2646016/5000000] return=73.453 policy_loss=-0.0438
+[2650112/5000000] return=81.326 policy_loss=-0.0419
+[2658304/5000000] return=78.044 policy_loss=-0.0370
+[2662400/5000000] return=85.311 policy_loss=-0.0306
+[2666496/5000000] return=82.907 policy_loss=-0.0315
+[2670592/5000000] return=95.198 policy_loss=-0.0464
+[2678784/5000000] return=90.338 policy_loss=-0.0278
+[2682880/5000000] return=106.858 policy_loss=-0.0320
+[2686976/5000000] return=86.786 policy_loss=-0.0329
+[2691072/5000000] return=86.416 policy_loss=-0.0330
+[2695168/5000000] return=79.097 policy_loss=-0.0201
+[2703360/5000000] return=91.705 policy_loss=-0.0318
+--- Starting Evaluation at step 2703360 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[2703360] Eval Return: 161.43 | Eval Success: 0.00
+[2707456/5000000] return=85.816 policy_loss=-0.0425
+[2711552/5000000] return=77.891 policy_loss=-0.0371
+[2715648/5000000] return=105.201 policy_loss=-0.0373
+[2723840/5000000] return=106.005 policy_loss=-0.0295
+[2727936/5000000] return=82.769 policy_loss=-0.0314
+[2732032/5000000] return=90.911 policy_loss=-0.0322
+[2736128/5000000] return=85.108 policy_loss=-0.0281
+[2740224/5000000] return=81.392 policy_loss=-0.0239
+[2748416/5000000] return=78.989 policy_loss=-0.0360
+[2752512/5000000] return=76.988 policy_loss=-0.0407
+[2756608/5000000] return=104.900 policy_loss=-0.0380
+[2760704/5000000] return=81.695 policy_loss=-0.0407
+[2768896/5000000] return=79.919 policy_loss=-0.0373
+[2772992/5000000] return=90.439 policy_loss=-0.0398
+[2777088/5000000] return=83.264 policy_loss=-0.0276
+[2781184/5000000] return=85.960 policy_loss=-0.0347
+[2785280/5000000] return=64.696 policy_loss=-0.0359
+[2793472/5000000] return=77.320 policy_loss=-0.0435
+[2797568/5000000] return=72.605 policy_loss=-0.0443
+[2801664/5000000] return=83.731 policy_loss=-0.0345
+--- Starting Evaluation at step 2801664 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[2801664] Eval Return: 196.21 | Eval Success: 0.00
+[2805760/5000000] return=85.346 policy_loss=-0.0355
+[2813952/5000000] return=89.427 policy_loss=-0.0337
+[2818048/5000000] return=69.532 policy_loss=-0.0274
+[2822144/5000000] return=95.645 policy_loss=-0.0196
+[2826240/5000000] return=88.897 policy_loss=-0.0322
+[2830336/5000000] return=94.432 policy_loss=-0.0189
+[2838528/5000000] return=81.788 policy_loss=-0.0404
+[2842624/5000000] return=89.314 policy_loss=-0.0360
+[2846720/5000000] return=83.704 policy_loss=-0.0304
+[2850816/5000000] return=92.549 policy_loss=-0.0436
+[2859008/5000000] return=95.478 policy_loss=-0.0345
+[2863104/5000000] return=95.302 policy_loss=-0.0412
+[2867200/5000000] return=82.651 policy_loss=-0.0304
+[2871296/5000000] return=82.697 policy_loss=-0.0391
+[2875392/5000000] return=98.167 policy_loss=-0.0419
+[2883584/5000000] return=98.750 policy_loss=-0.0452
+[2887680/5000000] return=92.448 policy_loss=-0.0352
+[2891776/5000000] return=99.079 policy_loss=-0.0326
+[2895872/5000000] return=110.839 policy_loss=-0.0410
+[2904064/5000000] return=81.955 policy_loss=-0.0433
+--- Starting Evaluation at step 2904064 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[2904064] Eval Return: 159.27 | Eval Success: 0.00
+[2908160/5000000] return=90.297 policy_loss=-0.0461
+[2912256/5000000] return=98.002 policy_loss=-0.0458
+[2916352/5000000] return=97.891 policy_loss=-0.0409
+[2920448/5000000] return=82.745 policy_loss=-0.0300
+[2928640/5000000] return=98.028 policy_loss=-0.0324
+[2932736/5000000] return=105.303 policy_loss=-0.0428
+[2936832/5000000] return=71.540 policy_loss=-0.0468
+[2940928/5000000] return=101.139 policy_loss=-0.0348
+[2945024/5000000] return=86.335 policy_loss=-0.0390
+[2953216/5000000] return=107.400 policy_loss=-0.0324
+[2957312/5000000] return=104.540 policy_loss=-0.0363
+[2961408/5000000] return=91.960 policy_loss=-0.0349
+[2965504/5000000] return=83.664 policy_loss=-0.0351
+[2973696/5000000] return=83.528 policy_loss=-0.0403
+[2977792/5000000] return=99.854 policy_loss=-0.0257
+[2981888/5000000] return=93.477 policy_loss=-0.0327
+[2985984/5000000] return=87.286 policy_loss=-0.0425
+[2990080/5000000] return=90.207 policy_loss=-0.0202
+[2998272/5000000] return=104.596 policy_loss=-0.0447
+[3002368/5000000] return=107.135 policy_loss=-0.0437
+--- Starting Evaluation at step 3002368 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[3002368] Eval Return: 94.75 | Eval Success: 0.00
+[3006464/5000000] return=95.391 policy_loss=-0.0348
+[3010560/5000000] return=91.804 policy_loss=-0.0307
+[3018752/5000000] return=97.876 policy_loss=-0.0255
+[3022848/5000000] return=97.683 policy_loss=-0.0394
+[3026944/5000000] return=85.239 policy_loss=-0.0368
+[3031040/5000000] return=100.433 policy_loss=-0.0366
+[3035136/5000000] return=109.066 policy_loss=-0.0344
+[3043328/5000000] return=103.290 policy_loss=-0.0391
+[3047424/5000000] return=96.306 policy_loss=-0.0315
+[3051520/5000000] return=86.693 policy_loss=-0.0333
+[3055616/5000000] return=107.020 policy_loss=-0.0335
+[3063808/5000000] return=100.756 policy_loss=-0.0429
+[3067904/5000000] return=80.358 policy_loss=-0.0279
+[3072000/5000000] return=88.192 policy_loss=-0.0284
+[3076096/5000000] return=107.890 policy_loss=-0.0143
+[3080192/5000000] return=84.556 policy_loss=-0.0323
+[3088384/5000000] return=68.933 policy_loss=-0.0363
+[3092480/5000000] return=79.309 policy_loss=-0.0354
+[3096576/5000000] return=92.355 policy_loss=-0.0345
+[3100672/5000000] return=98.729 policy_loss=-0.0262
+--- Starting Evaluation at step 3100672 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[3100672] Eval Return: 118.46 | Eval Success: 0.00
+[3108864/5000000] return=94.845 policy_loss=-0.0257
+[3112960/5000000] return=93.766 policy_loss=-0.0371
+[3117056/5000000] return=85.371 policy_loss=-0.0149
+[3121152/5000000] return=98.546 policy_loss=-0.0330
+[3125248/5000000] return=68.890 policy_loss=-0.0357
+[3133440/5000000] return=96.260 policy_loss=-0.0329
+[3137536/5000000] return=100.703 policy_loss=-0.0317
+[3141632/5000000] return=106.095 policy_loss=-0.0316
+[3145728/5000000] return=82.956 policy_loss=-0.0275
+[3153920/5000000] return=82.153 policy_loss=-0.0335
+[3158016/5000000] return=98.927 policy_loss=-0.0326
+[3162112/5000000] return=94.343 policy_loss=-0.0303
+[3166208/5000000] return=88.987 policy_loss=-0.0204
+[3170304/5000000] return=94.444 policy_loss=-0.0314
+[3178496/5000000] return=101.536 policy_loss=-0.0277
+[3182592/5000000] return=106.283 policy_loss=-0.0234
+[3186688/5000000] return=101.132 policy_loss=-0.0262
+[3190784/5000000] return=110.964 policy_loss=-0.0324
+[3198976/5000000] return=112.878 policy_loss=-0.0313
+[3203072/5000000] return=78.263 policy_loss=-0.0301
+--- Starting Evaluation at step 3203072 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[3203072] Eval Return: 177.65 | Eval Success: 0.00
+[3207168/5000000] return=101.842 policy_loss=-0.0221
+[3211264/5000000] return=94.779 policy_loss=-0.0219
+[3215360/5000000] return=105.152 policy_loss=-0.0341
+[3223552/5000000] return=104.854 policy_loss=-0.0175
+[3227648/5000000] return=98.498 policy_loss=-0.0203
+[3231744/5000000] return=97.594 policy_loss=-0.0230
+[3235840/5000000] return=92.428 policy_loss=-0.0275
+[3244032/5000000] return=88.402 policy_loss=-0.0231
+[3248128/5000000] return=102.678 policy_loss=-0.0301
+[3252224/5000000] return=114.854 policy_loss=-0.0137
+[3256320/5000000] return=87.934 policy_loss=-0.0157
+[3260416/5000000] return=112.538 policy_loss=-0.0180
+[3268608/5000000] return=120.058 policy_loss=-0.0174
+[3272704/5000000] return=113.593 policy_loss=-0.0201
+[3276800/5000000] return=105.734 policy_loss=-0.0199
+[3280896/5000000] return=126.695 policy_loss=-0.0245
+[3289088/5000000] return=114.155 policy_loss=-0.0126
+[3293184/5000000] return=111.645 policy_loss=-0.0184
+[3297280/5000000] return=108.087 policy_loss=-0.0127
+[3301376/5000000] return=90.695 policy_loss=-0.0156
+--- Starting Evaluation at step 3301376 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[3301376] Eval Return: 87.66 | Eval Success: 0.00
+[3305472/5000000] return=105.958 policy_loss=-0.0214
+[3313664/5000000] return=121.956 policy_loss=-0.0204
+[3317760/5000000] return=122.742 policy_loss=-0.0135
+[3321856/5000000] return=104.455 policy_loss=-0.0022
+[3325952/5000000] return=102.685 policy_loss=-0.0333
+[3330048/5000000] return=117.606 policy_loss=-0.0139
+[3338240/5000000] return=119.517 policy_loss=-0.0201
+[3342336/5000000] return=116.668 policy_loss=-0.0143
+[3346432/5000000] return=117.817 policy_loss=-0.0343
+[3350528/5000000] return=126.897 policy_loss=-0.0263
+[3358720/5000000] return=109.610 policy_loss=-0.0131
+[3362816/5000000] return=106.145 policy_loss=-0.0166
+[3366912/5000000] return=101.751 policy_loss=-0.0241
+[3371008/5000000] return=119.898 policy_loss=-0.0139
+[3375104/5000000] return=129.172 policy_loss=-0.0172
+[3383296/5000000] return=112.369 policy_loss=-0.0070
+[3387392/5000000] return=113.602 policy_loss=-0.0120
+[3391488/5000000] return=108.172 policy_loss=-0.0065
+[3395584/5000000] return=102.090 policy_loss=-0.0254
+[3403776/5000000] return=100.387 policy_loss=-0.0139
+--- Starting Evaluation at step 3403776 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[3403776] Eval Return: 140.90 | Eval Success: 0.00
+[3407872/5000000] return=125.915 policy_loss=-0.0092
+[3411968/5000000] return=115.918 policy_loss=-0.0216
+[3416064/5000000] return=126.740 policy_loss=-0.0101
+[3420160/5000000] return=137.256 policy_loss=0.0191
+[3428352/5000000] return=119.825 policy_loss=-0.0096
+[3432448/5000000] return=132.923 policy_loss=-0.0045
+[3436544/5000000] return=136.355 policy_loss=-0.0224
+[3440640/5000000] return=111.505 policy_loss=-0.0128
+[3448832/5000000] return=149.403 policy_loss=-0.0000
+[3452928/5000000] return=103.304 policy_loss=-0.0129
+[3457024/5000000] return=136.064 policy_loss=-0.0059
+[3461120/5000000] return=119.050 policy_loss=-0.0051
+[3465216/5000000] return=129.193 policy_loss=0.0012
+[3473408/5000000] return=118.598 policy_loss=-0.0119
+[3477504/5000000] return=115.175 policy_loss=-0.0092
+[3481600/5000000] return=121.211 policy_loss=-0.0036
+[3485696/5000000] return=117.205 policy_loss=-0.0243
+[3493888/5000000] return=124.781 policy_loss=-0.0117
+[3497984/5000000] return=125.218 policy_loss=-0.0240
+[3502080/5000000] return=117.768 policy_loss=-0.0083
+--- Starting Evaluation at step 3502080 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[3502080] Eval Return: 184.62 | Eval Success: 0.00
+[3506176/5000000] return=97.364 policy_loss=-0.0213
+[3510272/5000000] return=111.171 policy_loss=-0.0196
+[3518464/5000000] return=106.274 policy_loss=-0.0065
+[3522560/5000000] return=130.579 policy_loss=-0.0184
+[3526656/5000000] return=100.475 policy_loss=-0.0173
+[3530752/5000000] return=118.348 policy_loss=-0.0084
+[3538944/5000000] return=101.383 policy_loss=-0.0251
+[3543040/5000000] return=94.447 policy_loss=-0.0078
+[3547136/5000000] return=100.811 policy_loss=-0.0231
+[3551232/5000000] return=129.339 policy_loss=-0.0184
+[3555328/5000000] return=85.624 policy_loss=-0.0238
+[3563520/5000000] return=113.210 policy_loss=-0.0161
+[3567616/5000000] return=108.773 policy_loss=-0.0180
+[3571712/5000000] return=105.159 policy_loss=-0.0259
+[3575808/5000000] return=93.421 policy_loss=-0.0279
+[3584000/5000000] return=114.416 policy_loss=-0.0121
+[3588096/5000000] return=118.210 policy_loss=-0.0081
+[3592192/5000000] return=109.680 policy_loss=-0.0117
+[3596288/5000000] return=100.306 policy_loss=-0.0073
+[3600384/5000000] return=111.007 policy_loss=0.0091
+--- Starting Evaluation at step 3600384 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[3600384] Eval Return: 133.81 | Eval Success: 0.00
+[3608576/5000000] return=92.837 policy_loss=-0.0176
+[3612672/5000000] return=108.599 policy_loss=-0.0116
+[3616768/5000000] return=95.222 policy_loss=-0.0263
+[3620864/5000000] return=100.886 policy_loss=-0.0132
+[3629056/5000000] return=99.168 policy_loss=-0.0114
+[3633152/5000000] return=127.718 policy_loss=-0.0119
+[3637248/5000000] return=99.695 policy_loss=-0.0088
+[3641344/5000000] return=81.120 policy_loss=-0.0119
+[3645440/5000000] return=98.987 policy_loss=-0.0230
+[3653632/5000000] return=106.500 policy_loss=-0.0143
+[3657728/5000000] return=107.878 policy_loss=-0.0141
+[3661824/5000000] return=106.640 policy_loss=-0.0147
+[3665920/5000000] return=96.583 policy_loss=-0.0280
+[3670016/5000000] return=81.606 policy_loss=-0.0280
+[3678208/5000000] return=108.138 policy_loss=-0.0238
+[3682304/5000000] return=92.432 policy_loss=-0.0206
+[3686400/5000000] return=100.705 policy_loss=-0.0196
+[3690496/5000000] return=102.102 policy_loss=-0.0194
+[3698688/5000000] return=99.231 policy_loss=-0.0253
+[3702784/5000000] return=102.403 policy_loss=-0.0208
+--- Starting Evaluation at step 3702784 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[3702784] Eval Return: 183.75 | Eval Success: 0.00
+[3706880/5000000] return=99.564 policy_loss=-0.0292
+[3710976/5000000] return=102.297 policy_loss=-0.0180
+[3715072/5000000] return=105.416 policy_loss=-0.0220
+[3723264/5000000] return=109.724 policy_loss=-0.0314
+[3727360/5000000] return=114.396 policy_loss=-0.0150
+[3731456/5000000] return=116.442 policy_loss=-0.0305
+[3735552/5000000] return=103.808 policy_loss=-0.0125
+[3743744/5000000] return=95.103 policy_loss=-0.0256
+[3747840/5000000] return=113.101 policy_loss=-0.0286
+[3751936/5000000] return=102.490 policy_loss=-0.0255
+[3756032/5000000] return=111.507 policy_loss=-0.0314
+[3760128/5000000] return=96.505 policy_loss=-0.0220
+[3768320/5000000] return=108.003 policy_loss=-0.0237
+[3772416/5000000] return=109.175 policy_loss=-0.0142
+[3776512/5000000] return=123.200 policy_loss=-0.0295
+[3780608/5000000] return=138.412 policy_loss=-0.0146
+[3788800/5000000] return=99.477 policy_loss=-0.0177
+[3792896/5000000] return=103.149 policy_loss=-0.0225
+[3796992/5000000] return=88.660 policy_loss=-0.0188
+[3801088/5000000] return=117.815 policy_loss=-0.0112
+--- Starting Evaluation at step 3801088 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[3801088] Eval Return: 182.08 | Eval Success: 0.00
+[3805184/5000000] return=125.514 policy_loss=-0.0262
+[3813376/5000000] return=122.590 policy_loss=-0.0262
+[3817472/5000000] return=113.653 policy_loss=-0.0211
+[3821568/5000000] return=109.144 policy_loss=-0.0168
+[3825664/5000000] return=92.331 policy_loss=-0.0286
+[3833856/5000000] return=101.394 policy_loss=-0.0169
+[3837952/5000000] return=113.012 policy_loss=-0.0197
+[3842048/5000000] return=113.288 policy_loss=-0.0310
+[3846144/5000000] return=107.601 policy_loss=-0.0219
+[3850240/5000000] return=83.315 policy_loss=-0.0170
+[3858432/5000000] return=107.402 policy_loss=-0.0260
+[3862528/5000000] return=87.220 policy_loss=-0.0138
+[3866624/5000000] return=103.202 policy_loss=-0.0112
+[3870720/5000000] return=114.911 policy_loss=-0.0185
+[3878912/5000000] return=104.015 policy_loss=-0.0256
+[3883008/5000000] return=82.217 policy_loss=-0.0210
+[3887104/5000000] return=99.131 policy_loss=-0.0304
+[3891200/5000000] return=120.376 policy_loss=-0.0143
+[3895296/5000000] return=104.277 policy_loss=-0.0041
+[3903488/5000000] return=114.704 policy_loss=-0.0080
+--- Starting Evaluation at step 3903488 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[3903488] Eval Return: 52.34 | Eval Success: 0.00
+[3907584/5000000] return=111.784 policy_loss=0.0075
+[3911680/5000000] return=102.573 policy_loss=-0.0261
+[3915776/5000000] return=93.938 policy_loss=-0.0208
+[3923968/5000000] return=106.235 policy_loss=-0.0246
+[3928064/5000000] return=107.758 policy_loss=-0.0131
+[3932160/5000000] return=126.969 policy_loss=-0.0110
+[3936256/5000000] return=127.366 policy_loss=-0.0106
+[3940352/5000000] return=96.821 policy_loss=-0.0073
+[3948544/5000000] return=96.581 policy_loss=-0.0148
+[3952640/5000000] return=91.381 policy_loss=-0.0214
+[3956736/5000000] return=97.749 policy_loss=-0.0164
+[3960832/5000000] return=94.145 policy_loss=-0.0311
+[3969024/5000000] return=78.270 policy_loss=-0.0209
+[3973120/5000000] return=89.340 policy_loss=-0.0229
+[3977216/5000000] return=91.166 policy_loss=-0.0289
+[3981312/5000000] return=113.013 policy_loss=-0.0173
+[3985408/5000000] return=89.051 policy_loss=-0.0291
+[3993600/5000000] return=90.885 policy_loss=-0.0258
+[3997696/5000000] return=93.123 policy_loss=-0.0144
+[4001792/5000000] return=92.177 policy_loss=-0.0304
+--- Starting Evaluation at step 4001792 ---
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /opt/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[4001792] Eval Return: 103.91 | Eval Success: 0.00
+[4005888/5000000] return=77.289 policy_loss=-0.0212
+[4014080/5000000] return=105.097 policy_loss=-0.0253
+[4018176/5000000] return=108.767 policy_loss=-0.0274
+[4022272/5000000] return=128.461 policy_loss=-0.0257
+[4026368/5000000] return=115.410 policy_loss=-0.0155
+[4030464/5000000] return=90.651 policy_loss=-0.0093
+[4038656/5000000] return=119.686 policy_loss=-0.0131
+[4042752/5000000] return=97.837 policy_loss=-0.0232
+[4046848/5000000] return=106.720 policy_loss=-0.0050
+[4050944/5000000] return=104.770 policy_loss=-0.0217
+[4055040/5000000] return=104.581 policy_loss=-0.0249
+[4063232/5000000] return=79.199 policy_loss=-0.0150
+[4067328/5000000] return=115.958 policy_loss=-0.0063
+[4071424/5000000] return=102.229 policy_loss=-0.0023

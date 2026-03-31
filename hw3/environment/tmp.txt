@@ -1,0 +1,84 @@
+
+def _reward(self, state, action):
+        """Reusable reward function from action + observation vector.
+
+        action: 7d array with XYZ RPY Grip 
+        
+        Expects the same layout as _get_obs:
+            [qpos(7), bowl_rel_to_gripper(3), plate_rel_to_gripper(3), ...padding]
+        """
+        # get relative positions
+        bowl_relative_to_gripper = state[7:10]
+        plate_relative_to_gripper = state[10:13]
+        
+        # distance from gripper to bowl
+        optimal_grasp_offset = np.array([0.0, 0.1, 0.03])
+        grasp_error_vector = bowl_relative_to_gripper - optimal_grasp_offset
+        dist_gripper_to_grasp_point = np.linalg.norm(grasp_error_vector)
+        dist_gripper_to_grasp_xy = float(np.linalg.norm(grasp_error_vector[:2]))
+        dist_gripper_to_grasp_z = float(abs(grasp_error_vector[2]))
+        
+        dist_gripper_to_bowl = np.linalg.norm(bowl_relative_to_gripper)
+        dist_gripper_to_bowl_xy = float(np.linalg.norm(bowl_relative_to_gripper[:2]))
+        dist_gripper_to_bowl_z = float(abs(bowl_relative_to_gripper[2]))
+        
+        # distance from bowl to plate in xy
+        bowl_relative_to_plate = (state[7:10] - state[10:13])
+        dist_bowl_plate_xy = float(np.linalg.norm(bowl_relative_to_gripper[:2] - plate_relative_to_gripper[:2]))
+        dist_bowl_plate_z = float(abs(bowl_relative_to_gripper[2] - plate_relative_to_gripper[2]))
+        
+        # distance z from gripper to its init position
+        zRew = np.linalg.norm(state[2] - self.init_tcp[2])
+        
+        # encourage moving gripper to bowl
+        gripper_is_over_bowl = dist_gripper_to_grasp_xy < 0.07
+        reach_reward = 0.0
+        if gripper_is_over_bowl:
+            reach_reward = - dist_gripper_to_grasp_point
+        else: 
+            # penalize z movement when xy is not met
+            reach_reward = - dist_gripper_to_grasp_xy - 2 * zRew
+            
+        # penalize current rotations
+        eef_quat_xyz = state[3:6]
+        target_quat = np.array([1.0, 0.0, 0.0])
+        orientation_error = np.sum(np.square(eef_quat_xyz - target_quat))
+        state_orientation_penalty = 10.0 * orientation_error 
+        reward -= state_orientation_penalty
+        
+        # penalize gripper rotations
+        rotation_penalty = 0.5 * np.sum(np.square(action[3:6]))
+        reward -= rotation_penalty
+        
+        # if touching, encourage moving bowl to plate       
+        gripper_is_touching_bowl = dist_gripper_to_bowl < 0.07
+        if gripper_is_touching_bowl:
+            reach_reward = - dist_gripper_to_bowl + max(action[-1], 0) / 50
+            
+        # if touching, encourage closing the gripper
+        gripper_is_closed = state[6] > 0.02
+        if gripper_is_touching_bowl and gripper_is_closed:
+            reward += 1.0
+        
+        # if grasping and bowl over the plate, encourage lowering bowl into plate in z axis
+        is_bowl_over_plate = dist_bowl_plate_xy < 0.05
+        if gripper_is_touching_bowl and is_bowl_over_plate:
+            reward += 2.0
+            reward += -4*dist_bowl_plate_z
+        
+        # reward for success
+        bowl_touching_plate = abs(bowl_relative_to_plate[2]) < 0.05
+        is_success = (is_bowl_over_plate and bowl_touching_plate and bowl_relative_to_gripper[2] > plate_relative_to_gripper[2])
+        if is_success:
+            reward += 40.0 
+
+        reward_scale = 0.1
+        reward *= reward_scale
+        
+        reward_info = {
+            'reward': float(reward),
+            'is_grasping': gripper_is_touching_bowl,
+            'success_placed': is_success
+        }
+
+        return reward, reward_info
